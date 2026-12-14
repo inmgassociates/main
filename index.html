@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MG Associates ? Premium Taxation, Bookkeeping, Accountancy & Financial Management firm serving B2B and B2C clients locally and internationally.">
+  <meta name="keywords" content="taxation, bookkeeping, telebooking, accountancy, financial management, MG Associates, CPA, finance firm">
+  <meta name="author" content="MG Associates">
+  <meta property="og:title" content="MG Associates | Premium Financial Services">
+  <meta property="og:description" content="Expert taxation, bookkeeping, accountancy, and financial management for businesses and individuals worldwide.">
+  <meta property="og:type" content="website">
+  <title>MG Associates | Premium Financial Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+      <div class="logo-mark">MG</div>
+      <div class="logo-text">MG Associates<span>Financial Services</span></div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link" data-page="home" onclick="showPage('home')">Home</a>
+      <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+      <a class="nav-link" data-page="services" onclick="showPage('services')">Services</a>
+      <a class="nav-link" href="#industries">Industries</a>
+      <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+  <section class="contact-hero" aria-labelledby="home-about-title">
+    <div class="container contact-hero-inner">
+      <div class="contact-hero-intro">
+        <h1 id="home-about-title">MG Associates</h1>
+        <p>When managing day-to-day accounting responsibilities becomes time-consuming, it can take focus away from growing your business and achieving key priorities. At <strong>MG Associates</strong>, we provide reliable accounting, bookkeeping, taxation, and financial reporting services to help global businesses streamline their financial operations. We work closely with your team, ensuring accuracy, transparency, and timely support while allowing you to stay focused on what matters most — growing your business.</p>
+      </div>
+      <form class="home-contact-form" id="homeContactForm" aria-labelledby="home-contact-title" onsubmit="submitContactForm(event)">
+        <div class="contact-hero-copy">
+          <h2 class="contact-hero-title" id="home-contact-title">Connect With Our Accounting Team</h2>
+          <p>Tell us how your team works and where we can help.</p>
+        </div>
+        <div class="home-form-grid">
+          <div class="home-form-group">
+            <label for="homeContactName">Name</label>
+            <input id="homeContactName" name="name" type="text" placeholder="Please enter name" autocomplete="name" required>
+          </div>
+          <div class="home-form-group">
+            <label for="homeContactEmail">Email</label>
+            <input id="homeContactEmail" name="email" type="email" placeholder="Please enter company email" autocomplete="email" required>
+          </div>
+          <div class="home-form-group">
+            <label for="homeContactPhone">Contact Number</label>
+            <div class="home-phone-field">
+              <span class="home-phone-flag" aria-hidden="true">
+                <svg class="home-phone-flag-svg is-active" data-country="us" viewBox="0 0 24 16">
+                  <rect width="24" height="16" fill="#b22234"/>
+                  <path d="M0 2H24M0 4.5H24M0 7H24M0 9.5H24M0 12H24M0 14.5H24" stroke="#fff" stroke-width="1.25"/>
+                  <rect width="10.5" height="8.5" fill="#3c3b6e"/>
+                  <g fill="#fff">
+                    <circle cx="1.5" cy="1.5" r=".45"/><circle cx="3.5" cy="1.5" r=".45"/><circle cx="5.5" cy="1.5" r=".45"/><circle cx="7.5" cy="1.5" r=".45"/><circle cx="9" cy="1.5" r=".45"/>
+                    <circle cx="2.5" cy="3" r=".45"/><circle cx="4.5" cy="3" r=".45"/><circle cx="6.5" cy="3" r=".45"/><circle cx="8.5" cy="3" r=".45"/>
+                    <circle cx="1.5" cy="4.5" r=".45"/><circle cx="3.5" cy="4.5" r=".45"/><circle cx="5.5" cy="4.5" r=".45"/><circle cx="7.5" cy="4.5" r=".45"/><circle cx="9" cy="4.5" r=".45"/>
+                    <circle cx="2.5" cy="6" r=".45"/><circle cx="4.5" cy="6" r=".45"/><circle cx="6.5" cy="6" r=".45"/><circle cx="8.5" cy="6" r=".45"/>
+                    <circle cx="1.5" cy="7.5" r=".45"/><circle cx="3.5" cy="7.5" r=".45"/><circle cx="5.5" cy="7.5" r=".45"/><circle cx="7.5" cy="7.5" r=".45"/><circle cx="9" cy="7.5" r=".45"/>
+                  </g>
+                </svg>
+                <svg class="home-phone-flag-svg" data-country="ca" viewBox="0 0 24 16">
+                  <rect width="24" height="16" fill="#fff"/>
+                  <path d="M0 0H5V16H0ZM19 0H24V16H19Z" fill="#d80621"/>
+                  <path d="m12 2 1.15 2.4 1.8-1-.55 2.5 2 .7-2 1.1.55 2.7L12 8.8 9.05 10.4l.55-2.7-2-1.1 2-.7-.55-2.5 1.8 1z" fill="#d80621"/>
+                  <path d="M12 8.5v4" stroke="#d80621" stroke-width=".8"/>
+                </svg>
+                <svg class="home-phone-flag-svg" data-country="au" viewBox="0 0 24 16">
+                  <rect width="24" height="16" fill="#00008b"/>
+                  <path d="M0 0 10 7M10 0 0 7" stroke="#fff" stroke-width="2"/>
+                  <path d="M0 0 10 7M10 0 0 7" stroke="#c8102e" stroke-width=".8"/>
+                  <path d="M5 0v7M0 3.5h10" stroke="#fff" stroke-width="2.2"/>
+                  <path d="M5 0v7M0 3.5h10" stroke="#c8102e" stroke-width=".8"/>
+                  <path d="m17 3 .45 1.2 1.2.05-.95.75.32 1.2-1.02-.68-1.02.68.32-1.2-.95-.75 1.2-.05zM20 8l.35.9.9.04-.72.56.25.9-.78-.51-.78.51.25-.9-.72-.56.9-.04zM15 10l.4 1 .98.04-.77.62.27 1-.88-.57-.88.57.27-1-.77-.62.98-.04zM20 12.5l.3.8.8.03-.64.5.22.8-.68-.45-.68.45.22-.8-.64-.5.8-.03z" fill="#fff"/>
+                </svg>
+                <svg class="home-phone-flag-svg" data-country="in" viewBox="0 0 24 16">
+                  <rect width="24" height="5.34" fill="#ff9933"/>
+                  <rect y="5.33" width="24" height="5.34" fill="#fff"/>
+                  <rect y="10.66" width="24" height="5.34" fill="#138808"/>
+                  <circle cx="12" cy="8" r="2.1" fill="none" stroke="#000080" stroke-width=".55"/>
+                  <path d="M12 5.9v4.2M9.9 8h4.2M10.52 6.52l2.96 2.96M13.48 6.52l-2.96 2.96" stroke="#000080" stroke-width=".3"/>
+                </svg>
+              </span>
+              <select class="home-phone-code" id="homeContactCountryCode" name="countryCode" aria-label="Country calling code">
+                <option value="+1" data-country="us">US +1</option>
+                <option value="+1" data-country="ca">CA +1</option>
+                <option value="+61" data-country="au">AU +61</option>
+                <option value="+91" data-country="in">IN +91</option>
+              </select>
+              <input id="homeContactPhone" name="phone" type="tel" placeholder="(XXX) XXX-XXXX" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="home-form-group">
+            <label for="homeContactService">Choose a Service</label>
+            <select id="homeContactService" name="service" required>
+              <option value="" selected disabled>Choose a Service</option>
+              <option>Taxation</option>
+              <option>Bookkeeping / Telebooking</option>
+              <option>Accountancy</option>
+              <option>Financial Management</option>
+              <option>Business Setup</option>
+              <option>General Inquiry</option>
+            </select>
+          </div>
+          <div class="home-form-group home-form-message">
+            <label for="homeContactMessage">Send a Message</label>
+            <textarea id="homeContactMessage" name="message" placeholder="Tell us about your needs..." required></textarea>
+          </div>
+        </div>
+        <div class="terms-check home-contact-consent mb-3">
+          <input id="homeContactPrivacyConsent" name="privacyConsent" type="checkbox" required>
+          <span><label for="homeContactPrivacyConsent">I agree to the <a onclick="showPage('privacy')">Privacy Policy</a> and consent to being contacted by MG Associates.</label></span>
+        </div>
+        <button class="home-contact-submit" type="submit">Submit</button>
+        <p class="home-contact-privacy">We respect the confidentiality of the information you share.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- SERVICES OVERVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag flex-center gap-2 mb-2"><div class="tag-dot"></div><span class="label">What We Offer</span><div class="tag-dot"></div></div>
+        <h2 class="display-lg">Comprehensive Financial<br>Services Under One Roof</h2>
+        <div class="divider"></div>
+        <p class="body-lg" style="max-width:560px;margin:0 auto;">From startup compliance to enterprise financial strategy — our expert team handles it all with precision and care.</p>
+      </div>
+      <ul class="service-grid">
+        <li class="service-item"><a href="services.html#bookkeeping"><h3>Bookkeeping</h3></a></li>
+        <li class="service-item"><a href="services.html#transaction-recording"><h3>Detailed Transaction Recording</h3></a></li>
+        <li class="service-item"><a href="services.html#accounts-payable-receivable"><h3>Accounts Payable and Receivables</h3></a></li>
+        <li class="service-item"><a href="services.html#profit-and-loss"><h3>Income Statement / Profit and Loss Account</h3></a></li>
+        <li class="service-item"><a href="services.html#cash-flow"><h3>Cash Flow Management</h3></a></li>
+        <li class="service-item"><a href="services.html#bank-reconciliation"><h3>Bank Reconciliation</h3></a></li>
+        <li class="service-item"><a href="services.html#balance-sheet"><h3>Balance Sheet</h3></a></li>
+        <li class="service-item"><a href="services.html#year-end-closing"><h3>Year-End Closing and Reporting Support</h3></a></li>
+        <li class="service-item"><a href="services.html#financial-analysis"><h3>Financial Analysis and Reporting</h3></a></li>
+        <li class="service-item"><a href="services.html#payroll"><h3>Payroll Processing and Management</h3></a></li>
+        <li class="service-item"><a href="services.html#management-accounting"><h3>Management Accounting</h3></a></li>
+        <li class="service-item"><a href="services.html#cloud-software-setup"><h3>Cloud-Based Software Setup</h3></a></li>
+      </ul>
+      <div class="service-overview-cta">
+        <h3>Not Sure What You Need?</h3>
+        <button class="btn btn-primary" onclick="showPage('contact')">Book Free Consultation Call →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-section">
+    <div class="container">
+      <div class="why-brand">MG Associates</div>
+      <h2 class="why-title">Why choose MG Associates</h2>
+      <p class="why-subtitle">Reasons the work fits into a firm's existing finance function.</p>
+      <div class="why-grid">
+        <article class="why-card">
+          <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="16" r="7"/><circle cx="33" cy="19" r="5"/><circle cx="8" cy="22" r="4"/><path d="M4 37c0-7 5-11 12-11h4c7 0 12 4 12 11v3H4z"/><path d="M26 33c1-5 4-8 9-8 6 0 9 4 9 10v2H34"/></svg>
+          <h3>Dedicated capacity</h3>
+          <p>Professionals who cover bookkeeping, AP, AR, reconciliations, month-end and reporting as an extension of your finance team.</p>
+        </article>
+        <article class="why-card">
+          <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M6 24h36M24 6c6 5 9 11 9 18s-3 13-9 18M24 6c-6 5-9 11-9 18s3 13 9 18"/></svg>
+          <h3>Remote delivery team</h3>
+          <p>Dedicated capacity without building every accounting role in-house. Work follows the agreed scope and schedules.</p>
+        </article>
+        <article class="why-card">
+          <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 20h28v7a14 14 0 0 1-28 0zM24 34v9M16 43h16M15 8v8M33 8v8"/></svg>
+          <h3>Fits your systems</h3>
+          <p>We follow your chart of accounts, documentation rules and approval steps instead of forcing changes to your setup.</p>
+        </article>
+        <article class="why-card">
+          <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 35V10M7 35h34M12 29l8-8 7 5 13-14M34 12h6v6"/></svg>
+          <h3>Scales with you</h3>
+          <p>Support rises or falls with transaction volumes, entities and service needs.</p>
+        </article>
+        <article class="why-card">
+          <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="17" r="9"/><path d="M5 40c0-8 6-13 15-13 4 0 8 1 11 4M33 16l4 4 8-9"/></svg>
+          <h3>You keep control</h3>
+          <p>We do the agreed work. You keep client relationships, judgment, review and final sign-off.</p>
+        </article>
+        <article class="why-card">
+          <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="28" height="34" rx="3"/><path d="M18 8V4h12v4M17 27l6 6 10-13"/></svg>
+          <h3>Structured review</h3>
+          <p>Defined checkpoints flag discrepancies and missing documents before work reaches your review.</p>
+        </article>
+        <article class="why-card">
+          <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 11v14l9 5"/></svg>
+          <h3>Meeting deadlines</h3>
+          <p>Agreed deadlines and required check-ins meet your reporting calendar, so work and reviews stay on track.</p>
+        </article>
+        <article class="why-card">
+          <svg class="why-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 32h28a7 7 0 0 0 0-14 10 10 0 0 0-19-2A8 8 0 0 0 10 32z"/></svg>
+          <h3>Timezone coordination</h3>
+          <p>Overlapping working hours and a single point of contact keep handoffs with your team on track.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO WE SUPPORT -->
+  <section class="support-section">
+    <div class="container">
+      <div class="support-header">
+        <svg class="support-heading-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 8v32M7 10c8-5 16 6 25 0v23c-9 6-17-5-25 0"/></svg>
+        <h2 class="support-title">Who We Work With</h2>
+        <p>Flexible accounting support designed around the needs of businesses, accounting professionals and growing organisations.</p>
+      </div>
+      <div class="support-grid">
+        <article class="support-card">
+          <svg class="support-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 8v32M7 10c8-5 16 6 25 0v23c-9 6-17-5-25 0"/></svg>
+          <div><h3>Growing Businesses</h3><p>Reliable financial operations support for businesses looking to streamline accounting and focus on growth.</p></div>
+        </article>
+        <article class="support-card">
+          <svg class="support-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="8"/><path d="M10 41c0-10 5-17 14-17s14 7 14 17M18 24l6 8 6-8M24 32v9"/></svg>
+          <div><h3>CPA &amp; Accounting Firms</h3><p>Dedicated back-office assistance that expands your firm's capacity without increasing internal workload.</p></div>
+        </article>
+        <article class="support-card">
+          <svg class="support-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 35h34M10 31h28V12H10zM17 12V7h14v5M17 31V19M24 31V19M31 31V19M14 12v19M34 12v19"/></svg>
+          <div><h3>Established Enterprises</h3><p>Structured accounting processes and dependable support for businesses managing complex financial operations.</p></div>
+        </article>
+        <article class="support-card">
+          <img class="support-icon support-icon-image" src="assets/startup-rocket.png" alt="">
+          <div><h3>Startups &amp; Emerging Ventures</h3><p>Scalable accounting assistance that helps young businesses establish organised and efficient financial systems.</p></div>
+        </article>
+      </div>
+
+      <div class="process-label">Five-step process</div>
+      <div class="process-grid" aria-label="Five-step process">
+        <article class="process-step">
+          <div class="process-circle">1</div>
+          <h3>Setup</h3>
+          <p>Define functions, systems, deadlines and who approves.</p>
+        </article>
+        <article class="process-step">
+          <div class="process-circle">2</div>
+          <h3>Onboard</h3>
+          <p>Set up workflows, documentation, access and reporting schedules.</p>
+        </article>
+        <article class="process-step process-step-featured">
+          <div class="process-circle">3</div>
+          <h3>Complete the work</h3>
+          <p>Perform agreed activities in your systems.</p>
+        </article>
+        <article class="process-step">
+          <div class="process-circle">4</div>
+          <h3>Review &amp; resolve</h3>
+          <p>Correct exceptions, with your team providing review and judgment.</p>
+        </article>
+        <article class="process-step">
+          <div class="process-circle">5</div>
+          <h3>Deliver reports</h3>
+          <p>Send agreed reports on your schedule for final approval.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="industries-section" id="industries">
+    <div class="container">
+      <h2 class="industries-title">Industries served and the software we work in</h2>
+      <div class="industries-grid">
+        <article class="industry-card">
+          <svg class="industry-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 8v32M38 8v32M8 15c7-4 12 4 19 0M27 15c5-3 8 0 11-2"/></svg>
+          <div><h3>Hospitality, travel &amp; events</h3><p>Hospitality, travel, restaurants, events services</p></div>
+        </article>
+        <article class="industry-card">
+          <svg class="industry-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="12" width="27" height="23" rx="2"/><path d="M32 20h7l5 7v8H32zM10 35h3M26 35h3M36 24h5"/></svg>
+          <div><h3>Logistics &amp; supply chain</h3><p>Transport and warehousing, freight delivery, import and export</p></div>
+        </article>
+        <article class="industry-card">
+          <svg class="industry-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8L6 17h36zM10 19v16M18 19v16M30 19v16M38 19v16M6 38h36M8 42h32"/></svg>
+          <div><h3>Financial &amp; professional services</h3><p>Financial services, insurance, fund-raising</p></div>
+        </article>
+        <article class="industry-card">
+          <svg class="industry-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 35h34M10 31h28l-3-14H13zM13 17v-5l11-5 11 5v5M24 7v10M7 39h34"/></svg>
+          <div><h3>Real estate &amp; construction</h3><p>Commercial real estate, mortgage business</p></div>
+        </article>
+        <article class="industry-card">
+          <svg class="industry-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 22h32l-5-8H13zM8 22v12h32V22M14 34v6M34 34v6M12 40h24"/></svg>
+          <div><h3>Consumer &amp; retail</h3><p>Retail stores, e-commerce, consumer goods, grocery, apparel, electronics, wholesale</p></div>
+        </article>
+        <article class="industry-card">
+          <svg class="industry-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40V20M14 20h20M18 20l-4-8M30 20l4-8M7 40h34M12 44h24"/></svg>
+          <div><h3>Construction</h3><p>Contractors, builders and project-based accounting</p></div>
+        </article>
+      </div>
+      <div class="software-belt" aria-label="Accounting software supported">
+        <div class="software-track">
+          <div class="software-logo"><img src="assets/quickbooks.png" alt="QuickBooks"></div>
+          <div class="software-logo"><img src="assets/microsoft-excel.png" alt="Microsoft Excel"></div>
+          <div class="software-logo"><img src="assets/xero.png" alt="Xero Accounting Software"></div>
+          <div class="software-logo"><img src="assets/microsoft-dynamics-365.png" alt="Microsoft Dynamics 365"></div>
+          <div class="software-logo" aria-hidden="true"><img src="assets/quickbooks.png" alt=""></div>
+          <div class="software-logo" aria-hidden="true"><img src="assets/microsoft-excel.png" alt=""></div>
+          <div class="software-logo" aria-hidden="true"><img src="assets/xero.png" alt=""></div>
+          <div class="software-logo" aria-hidden="true"><img src="assets/microsoft-dynamics-365.png" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="container text-center">
+      <div class="section-tag flex-center gap-2 mb-2"><div class="tag-dot" style="background:rgba(255,255,255,0.5);"></div><span class="label" style="color:rgba(255,255,255,0.7);">Get Started Today</span></div>
+      <h2 class="display-lg mb-3" style="color:#fff;">Start with a Free Consultation Call.</h2>
+      <p style="color:rgba(255,255,255,0.75);max-width:480px;margin:0 auto 2rem;font-size:1rem;line-height:1.7;">Tell us what you need and speak with our team about the right financial services for you.</p>
+      <div class="flex-center gap-3" style="flex-wrap:wrap;">
+        <button class="btn btn-outline-white btn-lg" onclick="showPage('contact')">Book a Free Consultation Call →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER + FOOTER -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo mb-3">
+              <div class="logo-mark">MG</div>
+              <div class="logo-text" style="color:var(--white);">MG Associates<span>Financial Services</span></div>
+            </div>
+            <p>Premium taxation, bookkeeping, accountancy, and financial management services for businesses and individuals worldwide.</p>
+            <div style="margin-bottom:1rem;">
+              <div style="font-size:0.78rem;color:rgba(255,255,255,0.4);margin-bottom:0.5rem;">Subscribe to our newsletter</div>
+              <div class="newsletter-form">
+                <input class="newsletter-input" placeholder="Your email address" type="email">
+                <button class="btn btn-primary btn-sm" onclick="showNotif('Subscribed!','You\'ll receive our latest insights.')">Subscribe</button>
+              </div>
+            </div>
+            <div class="footer-social">
+              <div class="social-btn">in</div>
+              <div class="social-btn">𝕏</div>
+              <div class="social-btn">f</div>
+              <div class="social-btn">▶</div>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a onclick="showPage('services')">Taxation</a></li>
+              <li><a onclick="showPage('services')">Bookkeeping</a></li>
+              <li><a onclick="showPage('services')">Accountancy</a></li>
+              <li><a onclick="showPage('services')">Financial Management</a></li>
+              <li><a onclick="showPage('services')">Business Setup</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a onclick="showPage('about')">About Us</a></li>
+              <li><a onclick="showPage('about')">Our Team</a></li>
+              <li><a onclick="showPage('testimonials')">Testimonials</a></li>
+              <li><a onclick="showPage('contact')">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a onclick="showPage('privacy')">Privacy Policy</a></li>
+              <li><a onclick="showPage('terms')">Terms & Conditions</a></li>
+              <li><a onclick="showPage('refund')">Refund Policy</a></li>
+              <li><a onclick="showPage('faq')">FAQ</a></li>
+              <li><a onclick="showPage('contact')">Support</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2025 MG Associates. All rights reserved. Registered in India.</span>
+        <div class="footer-legal">
+          <a onclick="showPage('privacy')">Privacy</a>
+          <a onclick="showPage('terms')">Terms</a>
+          <a onclick="showPage('refund')">Refund Policy</a>
+          <a onclick="showPage('faq')">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<button class="chatbot-btn" onclick="toggleChatbot()" title="AI Assistant" aria-label="Open AI Assistant">
+  🌐
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🤖</div>
+    <div class="chatbot-header-info">
+      <div class="chatbot-name">MGA Assistant</div>
+      <div class="chatbot-status">Online · Typically replies instantly</div>
+    </div>
+    <div class="chatbot-close" onclick="toggleChatbot()">✕</div>
+  </div>
+  <div class="chatbot-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble">Hello! 👋 I'm the MG Associates AI assistant. I can help with services, tax queries, and onboarding. What brings you here today?</div>
+      <div class="chat-time">Just now</div>
+      <div class="chat-options">
+        <button class="chat-option" onclick="chatReply('Services & Support')">💼 Services & Support</button>
+        <button class="chat-option" onclick="chatReply('Free Consultation Call')">📞 Free Consultation Call</button>
+        <button class="chat-option" onclick="chatReply('Talk to a Human')">👤 Talk to a Human</button>
+      </div>
+    </div>
+  </div>
+  <div class="chatbot-footer">
+    <input class="chatbot-input" id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chatbot-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   COOKIE BANNER                                  -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div>🍪 We use cookies to enhance your experience. By continuing, you agree to our <a onclick="showPage('privacy')">Privacy Policy</a> and <a onclick="showPage('terms')">Terms</a>.</div>
+  <div class="cookie-actions">
+    <button class="btn btn-outline-white btn-sm" onclick="dismissCookie()">Decline</button>
+    <button class="btn btn-primary btn-sm" onclick="dismissCookie()">Accept All</button>
+  </div>
+</div>
+
+<!-- Notification Toast -->
+<div class="notification" id="notif">
+  <div class="notification-title" id="notif-title"></div>
+  <div class="notification-msg" id="notif-msg"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   JAVASCRIPT                                     -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+
+<script src="script.js"></script>
+</body>
+</html>

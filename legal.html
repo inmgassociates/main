@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MG Associates ? Premium Taxation, Bookkeeping, Accountancy & Financial Management firm serving B2B and B2C clients locally and internationally.">
+  <meta name="keywords" content="taxation, bookkeeping, telebooking, accountancy, financial management, MG Associates, CPA, finance firm">
+  <meta name="author" content="MG Associates">
+  <meta property="og:title" content="Policies & FAQ | MG Associates">
+  <meta property="og:description" content="Expert taxation, bookkeeping, accountancy, and financial management for businesses and individuals worldwide.">
+  <meta property="og:type" content="website">
+  <title>Policies & FAQ | MG Associates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+      <div class="logo-mark">MG</div>
+      <div class="logo-text">MG Associates<span>Financial Services</span></div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link" data-page="home" onclick="showPage('home')">Home</a>
+      <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+      <a class="nav-link" data-page="services" onclick="showPage('services')">Services</a>
+      <a class="nav-link" href="index.html#industries">Industries</a>
+      <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section id="faq">
+<div class="page-hero page-top">
+    <div class="container page-hero-inner">
+      <h1 class="display-lg" style="color:var(--white);">Frequently Asked<br>Questions</h1>
+      <p style="color:rgba(255,255,255,0.55);">Everything you need to know about MG Associates services, process, and onboarding.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container" style="max-width:760px;">
+      <div class="faq-item open">
+        <div class="faq-q" onclick="toggleFaq(this)"><span>How do I book a free consultation call?</span><div class="faq-q-icon">+</div></div>
+        <div class="faq-a">Use our contact form to tell us which service you are interested in and how to reach you. Our team will get in touch to arrange a free consultation call and discuss your needs.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span>What documents do I need to get started?</span><div class="faq-q-icon">+</div></div>
+        <div class="faq-a">For individual taxation: PAN card, Aadhaar, Form 16, bank statements, and investment proofs. For businesses: Certificate of Incorporation, GST registration, bank statements, previous year's financials, and director/partner details. You can upload all documents securely via your client portal.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span>Do you serve international clients and NRIs?</span><div class="faq-q-icon">+</div></div>
+        <div class="faq-a">Absolutely. We have extensive experience with NRI taxation, DTAA (Double Taxation Avoidance Agreements), FEMA compliance, and international tax structuring. We serve clients across the US, UK, UAE, Australia, Canada, Singapore, and more. All communication and document sharing is handled remotely through our secure portal.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span>What payment methods do you accept?</span><div class="faq-q-icon">+</div></div>
+        <div class="faq-a">We accept all major payment methods: UPI (GPay, PhonePe, Paytm), Credit/Debit Cards, Net Banking, NEFT/RTGS, international wire transfers, and flexible zero-interest options through Razorpay and Stripe for eligible clients.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span>How secure is my financial data?</span><div class="faq-q-icon">+</div></div>
+        <div class="faq-a">Your data security is our highest priority. We use 256-bit SSL encryption, secure cloud servers, role-based access controls, and are fully GDPR compliant. All team members sign NDAs. Documents are stored on encrypted servers with regular security audits. We never share your data with third parties.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span>Can I switch plans or cancel anytime?</span><div class="faq-q-icon">+</div></div>
+        <div class="faq-a">You can discuss service changes or cancellation with our team. Any applicable fees or refunds are handled according to your service agreement and our Refund Policy.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span>How long does it take to get my tax returns filed?</span><div class="faq-q-icon">+</div></div>
+        <div class="faq-a">For individual ITR: typically 2–5 business days after all documents are received. For corporate returns: 5–10 business days. During peak season (July–September), we recommend submitting documents early. Priority processing is available for Professional and Enterprise plan clients.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)"><span>What is telebooking and how does it differ from regular bookkeeping?</span><div class="faq-q-icon">+</div></div>
+        <div class="faq-a">Telebooking is remote bookkeeping delivered entirely online, without the need for an on-site accountant. You share your invoices, bank statements, and receipts via our secure portal, and our team maintains your books in real-time. It's more cost-effective than in-house bookkeeping and available to clients anywhere in the world.</div>
+      </div>
+    </div>
+  </section>
+  <section class="cta-section"><div class="container text-center"><h2 class="display-md mb-2" style="color:#fff;">Still have questions?</h2><p style="color:rgba(255,255,255,0.75);margin-bottom:1.5rem;">Our team is available Monday–Saturday, 9am–7pm IST. International clients can reach us via email 24/7.</p><div class="flex-center gap-3"><button class="btn btn-outline-white" onclick="showPage('contact')">Contact Us →</button><a class="whatsapp-btn" style="position:static;width:auto;height:auto;border-radius:var(--radius);padding:0.85rem 1.5rem;font-size:0.88rem;font-weight:600;background:#25D366;" href="#">💬 WhatsApp Us</a></div></div></section>
+  <footer class="footer"><div class="footer-bottom"><div class="container footer-bottom-inner"><span>© 2025 MG Associates.</span></div></div></footer>
+</section>
+
+<section id="privacy">
+<div class="page-hero page-top"><div class="container page-hero-inner"><h1 class="display-lg" style="color:var(--white);">Privacy Policy</h1><p style="color:rgba(255,255,255,0.55);">Last updated: 1 November 2025</p></div></div>
+  <section class="section"><div class="container" style="max-width:760px;">
+    <div class="body-lg mb-4">MG Associates ("we", "our", "us") is committed to protecting your personal information and your right to privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our services.</div>
+    <h2 class="heading-sm mb-2">1. Information We Collect</h2><p class="body-lg mb-4">We collect personal identification information (name, email, phone, PAN, Aadhaar), financial documents and records, usage data from our platform, and communication records. All data collection is GDPR compliant and purpose-limited.</p>
+    <h2 class="heading-sm mb-2">2. How We Use Your Information</h2><p class="body-lg mb-4">Your information is used solely to provide financial services, communicate about your account, improve our services, and comply with legal obligations. We never sell your data to third parties.</p>
+    <h2 class="heading-sm mb-2">3. Data Security</h2><p class="body-lg mb-4">We implement 256-bit SSL encryption, secure cloud storage, role-based access controls, regular security audits, and strict NDAs for all staff. Your financial data is treated with the highest confidentiality.</p>
+    <h2 class="heading-sm mb-2">4. Your Rights (GDPR)</h2><p class="body-lg mb-4">You have the right to access, correct, delete, or port your data. You may withdraw consent at any time. Contact in.mgassociates@gmail.com for data requests. We respond within 30 days.</p>
+    <h2 class="heading-sm mb-2">5. Cookies</h2><p class="body-lg mb-4">We use essential cookies for platform functionality and optional analytics cookies to improve user experience. You may manage cookie preferences via our cookie banner or browser settings.</p>
+    <h2 class="heading-sm mb-2">6. Contact</h2><p class="body-lg">For privacy inquiries: <strong>in.mgassociates@gmail.com</strong> · MG Associates, 123 Finance Tower, Connaught Place, New Delhi 110001.</p>
+  </div></section>
+  <footer class="footer"><div class="footer-bottom"><div class="container footer-bottom-inner"><span>© 2025 MG Associates.</span></div></div></footer>
+</section>
+
+<section id="terms">
+<div class="page-hero page-top"><div class="container page-hero-inner"><h1 class="display-lg" style="color:var(--white);">Terms & Conditions</h1><p style="color:rgba(255,255,255,0.55);">Last updated: 1 November 2025</p></div></div>
+  <section class="section"><div class="container" style="max-width:760px;">
+    <div class="body-lg mb-4">These Terms & Conditions govern your use of MG Associates services. By accessing our platform or engaging our services, you agree to be bound by these terms.</div>
+    <h2 class="heading-sm mb-2">1. Services</h2><p class="body-lg mb-4">MG Associates provides taxation, bookkeeping, accountancy, and financial management services. Services are subject to availability and the specific terms of your chosen plan.</p>
+    <h2 class="heading-sm mb-2">2. Consultation</h2><p class="body-lg mb-4">The initial consultation call is free. Any further services, fees, and engagement terms will be discussed and agreed with you before work begins.</p>
+    <h2 class="heading-sm mb-2">3. Payments & EMI</h2><p class="body-lg mb-4">All fees are in INR unless otherwise stated. International clients may be billed in USD/GBP/AED. EMI plans are provided through Razorpay at 0% interest. Late payments may result in service suspension.</p>
+    <h2 class="heading-sm mb-2">4. Client Responsibilities</h2><p class="body-lg mb-4">Clients must provide accurate, complete, and timely information. MG Associates is not liable for errors arising from incomplete or incorrect client-provided data.</p>
+    <h2 class="heading-sm mb-2">5. Limitation of Liability</h2><p class="body-lg mb-4">Our liability is limited to fees paid in the preceding 3 months. We are not liable for indirect, consequential, or punitive damages.</p>
+    <h2 class="heading-sm mb-2">6. Governing Law</h2><p class="body-lg">These terms are governed by the laws of India. Disputes shall be subject to the exclusive jurisdiction of courts in New Delhi.</p>
+  </div></section>
+  <footer class="footer"><div class="footer-bottom"><div class="container footer-bottom-inner"><span>© 2025 MG Associates.</span></div></div></footer>
+</section>
+
+<section id="refund">
+<div class="page-hero page-top"><div class="container page-hero-inner"><h1 class="display-lg" style="color:var(--white);">Refund Policy</h1><p style="color:rgba(255,255,255,0.55);">Last updated: 1 November 2025</p></div></div>
+  <section class="section"><div class="container" style="max-width:760px;">
+    <div class="body-lg mb-4">MG Associates is committed to client satisfaction. This Refund Policy outlines the conditions under which refunds may be issued.</div>
+    <h2 class="heading-sm mb-2">1. Monthly Subscriptions</h2><p class="body-lg mb-4">If you cancel within 7 days of the first paid billing cycle, you are eligible for a full refund. After 7 days, refunds are pro-rated based on unused service days, at our discretion.</p>
+    <h2 class="heading-sm mb-2">2. Annual Subscriptions</h2><p class="body-lg mb-4">Annual plans cancelled within 30 days receive a full refund. After 30 days, a pro-rated refund is calculated for remaining months, minus a 10% processing fee.</p>
+    <h2 class="heading-sm mb-2">3. One-Time Services</h2><p class="body-lg mb-4">Refunds for completed one-time services (e.g., Business Setup, ITR Filing) are not available once work has commenced. Partial refunds may be issued for uncompleted work phases.</p>
+    <h2 class="heading-sm mb-2">4. How to Request a Refund</h2><p class="body-lg">Email in.mgassociates@gmail.com with your account details and reason for refund. Requests are reviewed within 5 business days. Approved refunds are processed within 10–14 business days.</p>
+  </div></section>
+  <footer class="footer"><div class="footer-bottom"><div class="container footer-bottom-inner"><span>© 2025 MG Associates.</span></div></div></footer>
+</section>
+
+<button class="chatbot-btn" onclick="toggleChatbot()" title="AI Assistant" aria-label="Open AI Assistant">
+  🌐
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🤖</div>
+    <div class="chatbot-header-info">
+      <div class="chatbot-name">MGA Assistant</div>
+      <div class="chatbot-status">Online · Typically replies instantly</div>
+    </div>
+    <div class="chatbot-close" onclick="toggleChatbot()">✕</div>
+  </div>
+  <div class="chatbot-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble">Hello! 👋 I'm the MG Associates AI assistant. I can help with services, tax queries, and onboarding. What brings you here today?</div>
+      <div class="chat-time">Just now</div>
+      <div class="chat-options">
+        <button class="chat-option" onclick="chatReply('Services & Support')">💼 Services & Support</button>
+        <button class="chat-option" onclick="chatReply('Free Consultation Call')">📞 Free Consultation Call</button>
+        <button class="chat-option" onclick="chatReply('Talk to a Human')">👤 Talk to a Human</button>
+      </div>
+    </div>
+  </div>
+  <div class="chatbot-footer">
+    <input class="chatbot-input" id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chatbot-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   COOKIE BANNER                                  -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div>🍪 We use cookies to enhance your experience. By continuing, you agree to our <a onclick="showPage('privacy')">Privacy Policy</a> and <a onclick="showPage('terms')">Terms</a>.</div>
+  <div class="cookie-actions">
+    <button class="btn btn-outline-white btn-sm" onclick="dismissCookie()">Decline</button>
+    <button class="btn btn-primary btn-sm" onclick="dismissCookie()">Accept All</button>
+  </div>
+</div>
+
+<!-- Notification Toast -->
+<div class="notification" id="notif">
+  <div class="notification-title" id="notif-title"></div>
+  <div class="notification-msg" id="notif-msg"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   JAVASCRIPT                                     -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+
+<script src="script.js"></script>
+</body>
+</html>

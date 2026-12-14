@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MG Associates ? Premium Taxation, Bookkeeping, Accountancy & Financial Management firm serving B2B and B2C clients locally and internationally.">
+  <meta name="keywords" content="taxation, bookkeeping, telebooking, accountancy, financial management, MG Associates, CPA, finance firm">
+  <meta name="author" content="MG Associates">
+  <meta property="og:title" content="Sign In | MG Associates">
+  <meta property="og:description" content="Expert taxation, bookkeeping, accountancy, and financial management for businesses and individuals worldwide.">
+  <meta property="og:type" content="website">
+  <title>Sign In | MG Associates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+      <div class="logo-mark">MG</div>
+      <div class="logo-text">MG Associates<span>Financial Services</span></div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link" data-page="home" onclick="showPage('home')">Home</a>
+      <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+      <a class="nav-link" data-page="services" onclick="showPage('services')">Services</a>
+      <a class="nav-link" href="index.html#industries">Industries</a>
+      <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="auth-wrap page-top">
+    <div class="auth-side">
+      <div class="auth-side-bg"></div>
+      <div class="auth-side-content">
+        <div class="logo mb-4">
+          <div class="logo-mark">MG</div>
+          <div class="logo-text">MG Associates<span>Financial Services</span></div>
+        </div>
+        <h2>Your Financial Partner,<br>Always Accessible</h2>
+        <p>Secure access to your complete financial world — tax filings, records, payments, and expert support.</p>
+        <div class="auth-feature"><div class="auth-feature-icon">🔐</div><div><div class="auth-feature-title">Bank-Level Security</div><div class="auth-feature-text">256-bit SSL encryption + 2FA protection</div></div></div>
+        <div class="auth-feature"><div class="auth-feature-icon">📊</div><div><div class="auth-feature-title">Real-Time Dashboard</div><div class="auth-feature-text">Track all financial records instantly</div></div></div>
+        <div class="auth-feature"><div class="auth-feature-icon">📞</div><div><div class="auth-feature-title">Free Consultation Call</div><div class="auth-feature-text">Talk with our team about your needs</div></div></div>
+        <div class="auth-feature"><div class="auth-feature-icon">🤖</div><div><div class="auth-feature-title">AI Assistant</div><div class="auth-feature-text">24/7 financial guidance at your fingertips</div></div></div>
+      </div>
+    </div>
+    <div class="auth-form-area">
+      <div class="auth-box">
+        <div class="auth-tabs">
+          <div class="auth-tab active" onclick="switchAuth('login',this)">Sign In</div>
+          <div class="auth-tab" onclick="switchAuth('signup',this)">Create Account</div>
+        </div>
+        <!-- LOGIN FORM -->
+        <div id="auth-login">
+          <h1>Welcome Back</h1>
+          <p class="sub">Sign in to access your client portal</p>
+          <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="your@email.com"></div>
+          <div class="form-group"><label class="form-label">Password</label><input class="form-input" type="password" placeholder="Enter your password"></div>
+          <div class="flex-between mb-3"><div class="terms-check"><input type="checkbox"><span style="font-size:0.8rem;">Remember me</span></div><a style="font-size:0.82rem;color:var(--brick);cursor:pointer;">Forgot password?</a></div>
+          <button class="btn btn-primary" style="width:100%;margin-bottom:1rem;" onclick="showPage('portal')">Sign In to Portal →</button>
+          <button class="btn btn-outline" style="width:100%;margin-bottom:1.5rem;" onclick="showNotif('OTP Login','OTP sent to your registered mobile number.')">🔑 Login with OTP</button>
+          <div class="auth-divider"><span>New to MG Associates?</span></div>
+          <button class="btn btn-outline" style="width:100%;margin-top:1rem;" onclick="showPage('contact')">Book a Free Consultation →</button>
+        </div>
+        <!-- SIGNUP FORM -->
+        <div id="auth-signup" style="display:none;">
+          <h1>Create Client Account</h1>
+          <p class="sub">Contact our team to discuss services and onboarding.</p>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">First Name</label><input class="form-input" placeholder="Rajesh"></div>
+            <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" placeholder="Kumar"></div>
+          </div>
+          <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="your@email.com"></div>
+          <div class="form-group"><label class="form-label">Phone Number</label><input class="form-input" placeholder="+91 9569234976"></div>
+          <div class="form-group"><label class="form-label">Password</label><input class="form-input" type="password" placeholder="Create a strong password"></div>
+          <div class="form-group"><label class="form-label">Confirm Password</label><input class="form-input" type="password" placeholder="Repeat your password"></div>
+          <div class="form-group"><label class="form-label">Service Plan</label><select class="form-input"><option>Basic Plan (₹2,999/month)</option><option>Professional Plan (₹6,999/month)</option><option>Enterprise Plan (₹14,999/month)</option></select></div>
+          <div class="terms-check mb-3"><input type="checkbox"><span>I agree to the <a style="color:var(--brick);">Terms & Conditions</a>, <a style="color:var(--brick);">Privacy Policy</a>, and consent to receive service communications.</span></div>
+          <button class="btn btn-primary" style="width:100%;margin-bottom:1rem;" onclick="showNotif('OTP Sent!','Check your email/phone for verification code.')">Create Account & Send OTP →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<button class="chatbot-btn" onclick="toggleChatbot()" title="AI Assistant" aria-label="Open AI Assistant">
+  🌐
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🤖</div>
+    <div class="chatbot-header-info">
+      <div class="chatbot-name">MGA Assistant</div>
+      <div class="chatbot-status">Online · Typically replies instantly</div>
+    </div>
+    <div class="chatbot-close" onclick="toggleChatbot()">✕</div>
+  </div>
+  <div class="chatbot-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble">Hello! 👋 I'm the MG Associates AI assistant. I can help with services, tax queries, and onboarding. What brings you here today?</div>
+      <div class="chat-time">Just now</div>
+      <div class="chat-options">
+        <button class="chat-option" onclick="chatReply('Services & Support')">💼 Services & Support</button>
+        <button class="chat-option" onclick="chatReply('Free Consultation Call')">📞 Free Consultation Call</button>
+        <button class="chat-option" onclick="chatReply('Talk to a Human')">👤 Talk to a Human</button>
+      </div>
+    </div>
+  </div>
+  <div class="chatbot-footer">
+    <input class="chatbot-input" id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chatbot-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   COOKIE BANNER                                  -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div>🍪 We use cookies to enhance your experience. By continuing, you agree to our <a onclick="showPage('privacy')">Privacy Policy</a> and <a onclick="showPage('terms')">Terms</a>.</div>
+  <div class="cookie-actions">
+    <button class="btn btn-outline-white btn-sm" onclick="dismissCookie()">Decline</button>
+    <button class="btn btn-primary btn-sm" onclick="dismissCookie()">Accept All</button>
+  </div>
+</div>
+
+<!-- Notification Toast -->
+<div class="notification" id="notif">
+  <div class="notification-title" id="notif-title"></div>
+  <div class="notification-msg" id="notif-msg"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   JAVASCRIPT                                     -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+
+<script src="script.js"></script>
+</body>
+</html>

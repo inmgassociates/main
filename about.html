@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MG Associates ? Premium Taxation, Bookkeeping, Accountancy & Financial Management firm serving B2B and B2C clients locally and internationally.">
+  <meta name="keywords" content="taxation, bookkeeping, telebooking, accountancy, financial management, MG Associates, CPA, finance firm">
+  <meta name="author" content="MG Associates">
+  <meta property="og:title" content="About | MG Associates">
+  <meta property="og:description" content="Expert taxation, bookkeeping, accountancy, and financial management for businesses and individuals worldwide.">
+  <meta property="og:type" content="website">
+  <title>About | MG Associates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+      <div class="logo-mark">MG</div>
+      <div class="logo-text">MG Associates<span>Financial Services</span></div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link" data-page="home" onclick="showPage('home')">Home</a>
+      <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+      <a class="nav-link" data-page="services" onclick="showPage('services')">Services</a>
+      <a class="nav-link" href="index.html#industries">Industries</a>
+      <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="about-hero page-top">
+    <div class="about-hero-bg"></div>
+    <div class="container page-hero-inner" style="position:relative;z-index:2;padding-top:3rem;padding-bottom:2rem;">
+      <div class="breadcrumb"><a onclick="showPage('home')">Home</a><span class="breadcrumb-sep">›</span><span>About Us</span></div>
+      <div class="section-tag gap-2 mb-2"><div class="tag-dot"></div><span class="label" style="color:var(--lavender);">Our Story</span></div>
+      <h1 class="display-lg" style="color:var(--white);margin-bottom:0.75rem;">Building Financial<br>Futures Since August 2024</h1>
+      <p style="color:rgba(255,255,255,0.55);max-width:560px;line-height:1.75;">MG Associates was founded on a simple belief: every business and individual deserves expert financial guidance, delivered with transparency and integrity.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <h2 class="display-md mb-3">From a New Practice to a Growing Business</h2>
+          <p class="body-lg mb-3">What began in 2024 as a boutique taxation consultancy has grown into a comprehensive financial services firm, serving clients across multiple countries.
+         <p style="font-size:0.92rem;color:var(--charcoal);line-height:1.75;margin-bottom:1.5rem;">Founded by co-founders Arvinder Kaur and Maahin Singh, the firm brings together their complementary expertise in taxation law and financial management. With a vision that extends beyond traditional compliance, we work closely with our clients as strategic financial partners, helping them navigate complex financial challenges, make informed decisions, and achieve sustainable financial growth.</p>
+          <div class="flex-col gap-2">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div><strong>August 2024</strong> — MG Associates began operations.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div><strong>July 2025</strong> — Made a modest expansion to the practice.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div><strong>Today</strong> — Currently working</div>
+            </div>
+          </div>
+        </div>
+        <div class="flex-col gap-3">
+          <div class="value-card"><h4>🎯 Our Mission</h4><p>To democratise access to premium financial services by empowering businesses of all sizes with expert guidance, innovative technology, and an unwavering commitment to integrity.</p></div>
+          <div class="value-card"><h4>🔭 Our Vision</h4><p>To become South Asia's most trusted financial services partner, recognised for precision, innovation, and a client-first approach in every engagement.</p></div>
+          <div class="value-card"><h4>💎 Our Values</h4><p>Integrity in every number. Precision in every report. Confidentiality in every interaction. Excellence in every deliverable.</p></div>
+          <div class="value-card"><h4>🌍 Global Reach</h4><p>We serve NRIs, international businesses, and Indian companies expanding into global markets, offering specialised expertise in cross-border tax treaties and international accounting standards.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer repeat -->
+  <footer class="footer"><div class="footer-bottom"><div class="container footer-bottom-inner"><span>© 2025 MG Associates. All rights reserved.</span><div class="footer-legal"><a onclick="showPage('privacy')">Privacy</a><a onclick="showPage('terms')">Terms</a><a onclick="showPage('faq')">FAQ</a></div></div></div></footer>
+
+<button class="chatbot-btn" onclick="toggleChatbot()" title="AI Assistant" aria-label="Open AI Assistant">
+  🌐
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🤖</div>
+    <div class="chatbot-header-info">
+      <div class="chatbot-name">MGA Assistant</div>
+      <div class="chatbot-status">Online · Typically replies instantly</div>
+    </div>
+    <div class="chatbot-close" onclick="toggleChatbot()">✕</div>
+  </div>
+  <div class="chatbot-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble">Hello! 👋 I'm the MG Associates AI assistant. I can help with services, tax queries, and onboarding. What brings you here today?</div>
+      <div class="chat-time">Just now</div>
+      <div class="chat-options">
+        <button class="chat-option" onclick="chatReply('Services & Support')">💼 Services & Support</button>
+        <button class="chat-option" onclick="chatReply('Free Consultation Call')">📞 Free Consultation Call</button>
+        <button class="chat-option" onclick="chatReply('Talk to a Human')">👤 Talk to a Human</button>
+      </div>
+    </div>
+  </div>
+  <div class="chatbot-footer">
+    <input class="chatbot-input" id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chatbot-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   COOKIE BANNER                                  -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div>🍪 We use cookies to enhance your experience. By continuing, you agree to our <a onclick="showPage('privacy')">Privacy Policy</a> and <a onclick="showPage('terms')">Terms</a>.</div>
+  <div class="cookie-actions">
+    <button class="btn btn-outline-white btn-sm" onclick="dismissCookie()">Decline</button>
+    <button class="btn btn-primary btn-sm" onclick="dismissCookie()">Accept All</button>
+  </div>
+</div>
+
+<!-- Notification Toast -->
+<div class="notification" id="notif">
+  <div class="notification-title" id="notif-title"></div>
+  <div class="notification-msg" id="notif-msg"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   JAVASCRIPT                                     -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+
+<script src="script.js"></script>
+</body>
+</html>

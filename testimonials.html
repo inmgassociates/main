@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MG Associates ? Premium Taxation, Bookkeeping, Accountancy & Financial Management firm serving B2B and B2C clients locally and internationally.">
+  <meta name="keywords" content="taxation, bookkeeping, telebooking, accountancy, financial management, MG Associates, CPA, finance firm">
+  <meta name="author" content="MG Associates">
+  <meta property="og:title" content="Testimonials | MG Associates">
+  <meta property="og:description" content="Expert taxation, bookkeeping, accountancy, and financial management for businesses and individuals worldwide.">
+  <meta property="og:type" content="website">
+  <title>Testimonials | MG Associates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+      <div class="logo-mark">MG</div>
+      <div class="logo-text">MG Associates<span>Financial Services</span></div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link" data-page="home" onclick="showPage('home')">Home</a>
+      <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+      <a class="nav-link" data-page="services" onclick="showPage('services')">Services</a>
+      <a class="nav-link" href="index.html#industries">Industries</a>
+      <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="page-hero page-top">
+    <div class="container page-hero-inner">
+      <h1 class="display-lg" style="color:var(--white);">Trusted by 150+<br>Clients Worldwide</h1>
+      <p style="color:rgba(255,255,255,0.55);">Real results. Real clients. Real financial transformations.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="testimonial-card"><div class="testimonial-quote">"</div><p class="testimonial-text">MG Associates transformed our entire accounting workflow. Our tax liability dropped by 32% in the first year.</p><div class="testimonial-author"><div class="author-avatar">RK</div><div><div class="author-name">Rajesh Kumar</div><div class="author-role">CEO, Nexus Pvt Ltd</div><div class="stars">★★★★★</div></div></div></div>
+        <div class="testimonial-card"><div class="testimonial-quote">"</div><p class="testimonial-text">As an NRI, managing Indian taxes was a nightmare until I found MG Associates. They handle everything remotely — seamlessly.</p><div class="testimonial-author"><div class="author-avatar" style="background:linear-gradient(135deg,var(--brick),var(--brick-dark));">PM</div><div><div class="author-name">Priya Mehta</div><div class="author-role">Software Architect, Dubai</div><div class="stars">★★★★★</div></div></div></div>
+        <div class="testimonial-card"><div class="testimonial-quote">"</div><p class="testimonial-text">The bookkeeping service is a game-changer. Real-time records, monthly P&L, always available to answer questions.</p><div class="testimonial-author"><div class="author-avatar" style="background:linear-gradient(135deg,var(--lavender),var(--charcoal));">AS</div><div><div class="author-name">Anita Sharma</div><div class="author-role">Owner, Sharma Exports</div><div class="stars">★★★★★</div></div></div></div>
+        <div class="testimonial-card"><div class="testimonial-quote">"</div><p class="testimonial-text">The financial setup they did for our startup saved us months of confusion. Perfect compliance from day one.</p><div class="testimonial-author"><div class="author-avatar" style="background:linear-gradient(135deg,#2D8CFF,#1A5FCC);">VT</div><div><div class="author-name">Vikram Tiwari</div><div class="author-role">Founder, TechNova Labs</div><div class="stars">★★★★★</div></div></div></div>
+        <div class="testimonial-card"><div class="testimonial-quote">"</div><p class="testimonial-text">Our GST notices dropped to zero after MG Associates took over. Their attention to detail is extraordinary.</p><div class="testimonial-author"><div class="author-avatar" style="background:linear-gradient(135deg,#6C3483,#A569BD);">SB</div><div><div class="author-name">Sunita Bajaj</div><div class="author-role">Director, Bajaj Trading Co.</div><div class="stars">★★★★★</div></div></div></div>
+        <div class="testimonial-card"><div class="testimonial-quote">"</div><p class="testimonial-text">Best investment we made for our business. The virtual CFO service gave us board-level financial strategy at a fraction of the cost.</p><div class="testimonial-author"><div class="author-avatar" style="background:linear-gradient(135deg,#117A65,#1ABC9C);">AM</div><div><div class="author-name">Amit Malhotra</div><div class="author-role">MD, Greenfield Industries</div><div class="stars">★★★★★</div></div></div></div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer"><div class="footer-bottom"><div class="container footer-bottom-inner"><span>© 2025 MG Associates.</span></div></div></footer>
+
+<button class="chatbot-btn" onclick="toggleChatbot()" title="AI Assistant" aria-label="Open AI Assistant">
+  🌐
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🤖</div>
+    <div class="chatbot-header-info">
+      <div class="chatbot-name">MGA Assistant</div>
+      <div class="chatbot-status">Online · Typically replies instantly</div>
+    </div>
+    <div class="chatbot-close" onclick="toggleChatbot()">✕</div>
+  </div>
+  <div class="chatbot-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble">Hello! 👋 I'm the MG Associates AI assistant. I can help with services, tax queries, and onboarding. What brings you here today?</div>
+      <div class="chat-time">Just now</div>
+      <div class="chat-options">
+        <button class="chat-option" onclick="chatReply('Services & Support')">💼 Services & Support</button>
+        <button class="chat-option" onclick="chatReply('Free Consultation Call')">📞 Free Consultation Call</button>
+        <button class="chat-option" onclick="chatReply('Talk to a Human')">👤 Talk to a Human</button>
+      </div>
+    </div>
+  </div>
+  <div class="chatbot-footer">
+    <input class="chatbot-input" id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chatbot-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   COOKIE BANNER                                  -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div>🍪 We use cookies to enhance your experience. By continuing, you agree to our <a onclick="showPage('privacy')">Privacy Policy</a> and <a onclick="showPage('terms')">Terms</a>.</div>
+  <div class="cookie-actions">
+    <button class="btn btn-outline-white btn-sm" onclick="dismissCookie()">Decline</button>
+    <button class="btn btn-primary btn-sm" onclick="dismissCookie()">Accept All</button>
+  </div>
+</div>
+
+<!-- Notification Toast -->
+<div class="notification" id="notif">
+  <div class="notification-title" id="notif-title"></div>
+  <div class="notification-msg" id="notif-msg"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   JAVASCRIPT                                     -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+
+<script src="script.js"></script>
+</body>
+</html>

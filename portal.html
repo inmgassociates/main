@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MG Associates ? Premium Taxation, Bookkeeping, Accountancy & Financial Management firm serving B2B and B2C clients locally and internationally.">
+  <meta name="keywords" content="taxation, bookkeeping, telebooking, accountancy, financial management, MG Associates, CPA, finance firm">
+  <meta name="author" content="MG Associates">
+  <meta property="og:title" content="Client Portal | MG Associates">
+  <meta property="og:description" content="Expert taxation, bookkeeping, accountancy, and financial management for businesses and individuals worldwide.">
+  <meta property="og:type" content="website">
+  <title>Client Portal | MG Associates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+      <div class="logo-mark">MG</div>
+      <div class="logo-text">MG Associates<span>Financial Services</span></div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link" data-page="home" onclick="showPage('home')">Home</a>
+      <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+      <a class="nav-link" data-page="services" onclick="showPage('services')">Services</a>
+      <a class="nav-link" href="index.html#industries">Industries</a>
+      <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="portal-wrap">
+    <!-- Sidebar -->
+    <div class="portal-sidebar">
+      <div class="portal-sidebar-header">
+        <div class="portal-user-avatar">RK</div>
+        <div class="portal-user-name">Rajesh Kumar</div>
+        <div class="portal-user-role">Professional Plan · Active Client</div>
+      </div>
+      <div class="portal-nav">
+        <div class="portal-nav-section">Main</div>
+        <div class="portal-nav-item active" onclick="portalNav(this,'dash')">📊 Dashboard</div>
+        <div class="portal-nav-item" onclick="portalNav(this,'records')">📋 Financial Records</div>
+        <div class="portal-nav-item" onclick="portalNav(this,'tax')">🧾 Tax Filings</div>
+        <div class="portal-nav-item" onclick="portalNav(this,'invoices')">💰 Invoices</div>
+        <div class="portal-nav-section">Manage</div>
+        <div class="portal-nav-item" onclick="portalNav(this,'upload')">📤 Upload Documents</div>
+        <div class="portal-nav-item" onclick="portalNav(this,'payments')">💳 Payments & EMI</div>
+        <div class="portal-nav-item" onclick="portalNav(this,'subscription')">🔄 Subscription</div>
+        <div class="portal-nav-item" onclick="portalNav(this,'booking')">📅 Book Appointment</div>
+        <div class="portal-nav-section">Support</div>
+        <div class="portal-nav-item" onclick="toggleChatbot()">🤖 AI Assistant</div>
+        <div class="portal-nav-item" onclick="portalNav(this,'reports')">📥 Download Reports</div>
+        <div class="portal-nav-item" onclick="showPage('home')">🚪 Sign Out</div>
+      </div>
+    </div>
+    <!-- Main -->
+    <div class="portal-main">
+      <div class="portal-topbar">
+        <div><div class="portal-greeting">Good morning, Rajesh 👋</div><div class="portal-title">My Dashboard</div></div>
+        <div class="flex gap-2">
+          <button class="btn btn-outline btn-sm">📥 Download Report</button>
+          <button class="btn btn-primary btn-sm" onclick="toggleChatbot()">🤖 AI Help</button>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card"><div><div class="kpi-label">Total Tax Saved</div><div class="kpi-value">₹84,200</div><div class="kpi-change kpi-up">↑ 18% vs last year</div></div><div class="kpi-icon">💰</div></div>
+        <div class="kpi-card"><div><div class="kpi-label">Pending Invoices</div><div class="kpi-value">3</div><div class="kpi-change kpi-down">₹12,500 due</div></div><div class="kpi-icon">📄</div></div>
+        <div class="kpi-card"><div><div class="kpi-label">ITR Status</div><div class="kpi-value" style="font-size:1.2rem;">Filed ✓</div><div class="kpi-change kpi-up">AY 2024–25</div></div><div class="kpi-icon">🧾</div></div>
+        <div class="kpi-card"><div><div class="kpi-label">GST Compliance</div><div class="kpi-value">100%</div><div class="kpi-change kpi-up">All returns current</div></div><div class="kpi-icon">✅</div></div>
+      </div>
+
+      <div class="portal-cards-row">
+        <!-- Recent Activity -->
+        <div>
+          <div class="portal-section-title">Recent Activity</div>
+          <div class="activity-list">
+            <div class="activity-item"><div class="activity-dot"></div><div class="activity-text">ITR filed for AY 2024–25 <span class="status-badge badge-green">Complete</span></div><div class="activity-time">Today</div></div>
+            <div class="activity-item"><div class="activity-dot" style="background:var(--lavender);"></div><div class="activity-text">Bank statement uploaded by you</div><div class="activity-time">Yesterday</div></div>
+            <div class="activity-item"><div class="activity-dot" style="background:#F39C12;"></div><div class="activity-text">GST GSTR-3B due 20th Nov <span class="status-badge badge-orange">Pending</span></div><div class="activity-time">3 days</div></div>
+            <div class="activity-item"><div class="activity-dot" style="background:#27ae60;"></div><div class="activity-text">Invoice #MGA-2024-089 paid</div><div class="activity-time">5 days</div></div>
+            <div class="activity-item"><div class="activity-dot"></div><div class="activity-text">Advance tax computation sent to you</div><div class="activity-time">1 week</div></div>
+          </div>
+        </div>
+        <!-- Quick Actions -->
+        <div>
+          <div class="portal-section-title">Quick Actions</div>
+          <div class="quick-actions">
+            <div class="qa-btn" onclick="showNotif('Upload','Secure document uploader ready.')"><div class="qa-icon">📤</div>Upload Docs</div>
+            <div class="qa-btn" onclick="showNotif('Payment','Razorpay payment gateway loading...')"><div class="qa-icon">💳</div>Pay Invoice</div>
+            <div class="qa-btn" onclick="showNotif('Appointment','Calendar availability loading...')"><div class="qa-icon">📅</div>Book Call</div>
+            <div class="qa-btn" onclick="showNotif('Download','Generating your financial report...')"><div class="qa-icon">📥</div>Download P&L</div>
+            <div class="qa-btn" onclick="toggleChatbot()"><div class="qa-icon">🤖</div>AI Chat</div>
+            <div class="qa-btn" onclick="showNotif('EMI Plan','EMI schedule sent to your email.')"><div class="qa-icon">📊</div>View EMI</div>
+          </div>
+
+          <div style="margin-top:1.5rem;">
+            <div class="portal-section-title">Tax Filing Status</div>
+            <div class="card" style="padding:1.2rem;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;font-size:0.87rem;"><span>ITR AY 2024–25</span><span class="status-badge badge-green">Filed</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;font-size:0.87rem;"><span>GST GSTR-1 Oct</span><span class="status-badge badge-green">Filed</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;font-size:0.87rem;"><span>GST GSTR-3B Nov</span><span class="status-badge badge-orange">Due 20 Nov</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.87rem;"><span>TDS Q2 Returns</span><span class="status-badge badge-green">Filed</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Document Upload -->
+      <div class="portal-section-title">Upload Documents</div>
+      <div class="upload-zone" onclick="showNotif('File Uploader','Secure upload system ready. Supports PDF, XLS, JPG, PNG.')">
+        <div class="upload-icon">📂</div>
+        <div style="font-weight:600;margin-bottom:0.3rem;">Drag & drop files here</div>
+        <div style="font-size:0.83rem;color:var(--text-light);">Supports PDF, Excel, JPG, PNG · Max 50MB · AES-256 encrypted</div>
+        <button class="btn btn-outline btn-sm" style="margin-top:1rem;">Browse Files</button>
+      </div>
+    </div>
+  </div>
+
+<button class="chatbot-btn" onclick="toggleChatbot()" title="AI Assistant" aria-label="Open AI Assistant">
+  🌐
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🤖</div>
+    <div class="chatbot-header-info">
+      <div class="chatbot-name">MGA Assistant</div>
+      <div class="chatbot-status">Online · Typically replies instantly</div>
+    </div>
+    <div class="chatbot-close" onclick="toggleChatbot()">✕</div>
+  </div>
+  <div class="chatbot-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble">Hello! 👋 I'm the MG Associates AI assistant. I can help with services, tax queries, and onboarding. What brings you here today?</div>
+      <div class="chat-time">Just now</div>
+      <div class="chat-options">
+        <button class="chat-option" onclick="chatReply('Services & Support')">💼 Services & Support</button>
+        <button class="chat-option" onclick="chatReply('Free Consultation Call')">📞 Free Consultation Call</button>
+        <button class="chat-option" onclick="chatReply('Talk to a Human')">👤 Talk to a Human</button>
+      </div>
+    </div>
+  </div>
+  <div class="chatbot-footer">
+    <input class="chatbot-input" id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chatbot-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   COOKIE BANNER                                  -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div>🍪 We use cookies to enhance your experience. By continuing, you agree to our <a onclick="showPage('privacy')">Privacy Policy</a> and <a onclick="showPage('terms')">Terms</a>.</div>
+  <div class="cookie-actions">
+    <button class="btn btn-outline-white btn-sm" onclick="dismissCookie()">Decline</button>
+    <button class="btn btn-primary btn-sm" onclick="dismissCookie()">Accept All</button>
+  </div>
+</div>
+
+<!-- Notification Toast -->
+<div class="notification" id="notif">
+  <div class="notification-title" id="notif-title"></div>
+  <div class="notification-msg" id="notif-msg"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   JAVASCRIPT                                     -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+
+<script src="script.js"></script>
+</body>
+</html>

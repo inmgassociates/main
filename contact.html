@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MG Associates ? Premium Taxation, Bookkeeping, Accountancy & Financial Management firm serving B2B and B2C clients locally and internationally.">
+  <meta name="keywords" content="taxation, bookkeeping, telebooking, accountancy, financial management, MG Associates, CPA, finance firm">
+  <meta name="author" content="MG Associates">
+  <meta property="og:title" content="Contact | MG Associates">
+  <meta property="og:description" content="Expert taxation, bookkeeping, accountancy, and financial management for businesses and individuals worldwide.">
+  <meta property="og:type" content="website">
+  <title>Contact | MG Associates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+      <div class="logo-mark">MG</div>
+      <div class="logo-text">MG Associates<span>Financial Services</span></div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link" data-page="home" onclick="showPage('home')">Home</a>
+      <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+      <a class="nav-link" data-page="services" onclick="showPage('services')">Services</a>
+      <a class="nav-link" href="index.html#industries">Industries</a>
+      <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="page-hero page-top">
+    <div class="container page-hero-inner">
+      <h1 class="display-lg" style="color:var(--white);">Let's Start a<br>Conversation</h1>
+      <p style="color:rgba(255,255,255,0.55);">Whether you have a question, need a quote, or want to book a consultation — we're here.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <h2 class="display-md mb-3">Get in Touch</h2>
+          <div class="contact-info-item"><div class="contact-info-icon">📍</div><div><div class="contact-info-label">Office Address</div><div class="contact-info-value">203, Smart Square, C704 Magnet House, Palam Extension, Ram Phal Chowk, near Shiksha Bharti School, Sector 7 Dwarka, New Delhi, Delhi 110077, India</div></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon">📞</div><div><div class="contact-info-label">Phone</div><div class="contact-info-value">+91 9569234976</div></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon">✉️</div><div><div class="contact-info-label">Email</div><div class="contact-info-value">in.mgassociates@gmail.com</div></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon">🕐</div><div><div class="contact-info-label">Working Hours</div><div class="contact-info-value">Mon–Sat: 9:00 AM – 5:00 PM IST · International: Email 24/7</div></div></div>
+          <div class="map-embed">
+            <iframe src="https://www.google.com/maps?q=28.585214,77.06853&amp;z=16&amp;output=embed" title="Google Map showing MG Associates' New Delhi office" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <p class="map-hint">Explore the location in Google Maps or open it for directions.</p>
+          <a class="btn btn-outline map-directions" href="https://maps.app.goo.gl/WQ3Q6ZsgwrebaSFh6" target="_blank" rel="noopener noreferrer">Open in Google Maps →</a>
+        </div>
+        <div class="card">
+          <h3 class="heading-sm mb-4">Send Us a Message</h3>
+          <form id="contactForm" onsubmit="submitContactForm(event)">
+            <div class="form-row">
+              <div class="form-group"><label class="form-label" for="contactFirstName">First Name</label><input class="form-input" id="contactFirstName" name="firstName" placeholder="Rajesh" autocomplete="given-name" required></div>
+              <div class="form-group"><label class="form-label" for="contactLastName">Last Name</label><input class="form-input" id="contactLastName" name="lastName" placeholder="Kumar" autocomplete="family-name" required></div>
+            </div>
+            <div class="form-group"><label class="form-label" for="contactEmail">Email Address</label><input class="form-input" id="contactEmail" name="email" type="email" placeholder="rajesh@company.com" autocomplete="email" required></div>
+            <div class="form-group"><label class="form-label" for="contactPhone">Phone Number</label><input class="form-input" id="contactPhone" name="phone" type="tel" placeholder="+91 9569234976" autocomplete="tel" required></div>
+            <div class="form-group"><label class="form-label" for="contactService">Service Interested In</label><select class="form-input" id="contactService" name="service" required><option value="" selected disabled>Select a service...</option><option>Taxation</option><option>Bookkeeping / Telebooking</option><option>Accountancy</option><option>Financial Management</option><option>Business Setup</option><option>General Inquiry</option></select></div>
+            <div class="form-group"><label class="form-label" for="contactMessage">Message</label><textarea class="form-input" id="contactMessage" name="message" placeholder="Tell us about your requirements..." required></textarea></div>
+            <div class="terms-check mb-3"><input id="contactPrivacyConsent" name="privacyConsent" type="checkbox" required><span><label for="contactPrivacyConsent">I agree to the <a onclick="showPage('privacy')">Privacy Policy</a> and consent to being contacted by MG Associates.</label></span></div>
+            <button class="btn btn-primary" type="submit" style="width:100%;">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer"><div class="footer-bottom"><div class="container footer-bottom-inner"><span>© 2025 MG Associates.</span></div></div></footer>
+
+<button class="chatbot-btn" onclick="toggleChatbot()" title="AI Assistant" aria-label="Open AI Assistant">
+  🌐
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🤖</div>
+    <div class="chatbot-header-info">
+      <div class="chatbot-name">MGA Assistant</div>
+      <div class="chatbot-status">Online · Typically replies instantly</div>
+    </div>
+    <div class="chatbot-close" onclick="toggleChatbot()">✕</div>
+  </div>
+  <div class="chatbot-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble">Hello! 👋 I'm the MG Associates AI assistant. I can help with services, tax queries, and onboarding. What brings you here today?</div>
+      <div class="chat-time">Just now</div>
+      <div class="chat-options">
+        <button class="chat-option" onclick="chatReply('Services & Support')">💼 Services & Support</button>
+        <button class="chat-option" onclick="chatReply('Free Consultation Call')">📞 Free Consultation Call</button>
+        <button class="chat-option" onclick="chatReply('Talk to a Human')">👤 Talk to a Human</button>
+      </div>
+    </div>
+  </div>
+  <div class="chatbot-footer">
+    <input class="chatbot-input" id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chatbot-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   COOKIE BANNER                                  -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div>🍪 We use cookies to enhance your experience. By continuing, you agree to our <a onclick="showPage('privacy')">Privacy Policy</a> and <a onclick="showPage('terms')">Terms</a>.</div>
+  <div class="cookie-actions">
+    <button class="btn btn-outline-white btn-sm" onclick="dismissCookie()">Decline</button>
+    <button class="btn btn-primary btn-sm" onclick="dismissCookie()">Accept All</button>
+  </div>
+</div>
+
+<!-- Notification Toast -->
+<div class="notification" id="notif">
+  <div class="notification-title" id="notif-title"></div>
+  <div class="notification-msg" id="notif-msg"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   JAVASCRIPT                                     -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+
+<script src="script.js"></script>
+</body>
+</html>

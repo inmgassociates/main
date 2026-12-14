@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MG Associates ? Premium Taxation, Bookkeeping, Accountancy & Financial Management firm serving B2B and B2C clients locally and internationally.">
+  <meta name="keywords" content="taxation, bookkeeping, telebooking, accountancy, financial management, MG Associates, CPA, finance firm">
+  <meta name="author" content="MG Associates">
+  <meta property="og:title" content="Services | MG Associates">
+  <meta property="og:description" content="Expert taxation, bookkeeping, accountancy, and financial management for businesses and individuals worldwide.">
+  <meta property="og:type" content="website">
+  <title>Services | MG Associates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+      <div class="logo-mark">MG</div>
+      <div class="logo-text">MG Associates<span>Financial Services</span></div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link" data-page="home" onclick="showPage('home')">Home</a>
+      <a class="nav-link" data-page="about" onclick="showPage('about')">About</a>
+      <a class="nav-link" data-page="services" onclick="showPage('services')">Services</a>
+      <a class="nav-link" href="index.html#industries">Industries</a>
+      <a class="nav-link" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="services-page page-top">
+  <section class="services-intro">
+    <div class="container">
+      <div class="breadcrumb"><a onclick="showPage('home')">Home</a><span class="breadcrumb-sep">›</span><span>Services</span></div>
+      <div class="section-tag gap-2 mb-2"><div class="tag-dot"></div><span class="label">Our Services</span></div>
+      <h1 class="display-lg">Accounting support for<br>every stage of business</h1>
+      <p class="body-lg">Practical bookkeeping, reporting and finance support to keep your records clear and decisions informed.</p>
+    </div>
+  </section>
+  <section class="services-detail-section">
+    <div class="container">
+      <div class="services-detail-grid">
+        <article class="service-detail-card" id="bookkeeping">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-bookkeeping"><span class="service-detail-number">01</span><span class="service-detail-heading">Bookkeeping</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-bookkeeping">
+            <p class="service-detail-tagline">Your Books, Up to Date. Your Operations, Uninterrupted.</p>
+            <p class="service-detail-description">We take care of recurring bookkeeping activities so your business or accounting practice can maintain complete and organised financial records without the burden of handling every transaction internally.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Daily, weekly and monthly bookkeeping.</li><li>Sales, purchase and expense recording.</li><li>Transaction coding based on the client's chart of accounts.</li><li>General ledger and subsidiary ledger maintenance.</li><li>Accounts categorisation and document management.</li><li>Catch-up bookkeeping and historical data entry.</li><li>Periodic ledger reviews and bookkeeping clean-up.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">Updated books, categorised transactions, maintained ledgers and organised accounting records.</p>
+            <h3>Ideal For</h3><p class="service-detail-description">Accounting firms requiring regular bookkeeping capacity and businesses looking to outsource routine accounting operations.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="transaction-recording">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-transaction-recording"><span class="service-detail-number">02</span><span class="service-detail-heading">Detailed Transaction Recording</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-transaction-recording">
+            <p class="service-detail-tagline">Every Entry Has a Place. Every Transaction Has a Trail.</p>
+            <p class="service-detail-description">Beyond basic data entry, we provide transaction-level accounting support, ensuring that financial activities are correctly classified, documented and reflected in the appropriate ledger accounts.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Sales invoices, purchase bills and credit notes.</li><li>Bank receipts, supplier payments and transfers.</li><li>Expense coding and account allocation.</li><li>Fixed asset purchase and disposal entries.</li><li>Journal entries and adjustment postings.</li><li>GST, VAT and applicable tax-code allocation as instructed.</li><li>Identification of duplicate, missing and incorrectly coded transactions.</li><li>Matching entries with supporting invoices and receipts.</li></ul>
+            <h3>Our Approach</h3><p class="service-detail-description">Transactions are processed according to your accounting policies, coding instructions and chart of accounts, with exceptions highlighted for review.</p>
+            <h3>What You Receive</h3><p class="service-detail-description">Transaction registers, updated general ledgers, journal records and exception reports.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="accounts-payable-receivable">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-accounts-payable-receivable"><span class="service-detail-number">03</span><span class="service-detail-heading">Accounts Payable and Receivables</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-accounts-payable-receivable">
+            <p class="service-detail-tagline">From Invoice Processing to Outstanding Balance Monitoring.</p>
+            <p class="service-detail-description">We manage the accounting workflows associated with money coming into and going out of your business. Our AP and AR support covers invoice processing, ledger maintenance, reconciliations and ageing analysis.</p>
+            <h3>What We Handle</h3>
+            <h4>Accounts Payable</h4>
+            <ul><li>Supplier invoice entry and coding.</li><li>Invoice verification against supporting documents.</li><li>Supplier ledger maintenance.</li><li>Supplier statement reconciliation.</li><li>Duplicate invoice identification.</li><li>Outstanding bill and payment schedule preparation.</li><li>Accounts payable ageing reports.</li></ul>
+            <h4>Accounts Receivable</h4>
+            <ul><li>Customer invoice processing.</li><li>Recording and allocation of customer receipts.</li><li>Customer ledger reconciliation.</li><li>Monitoring outstanding invoices.</li><li>Accounts receivable ageing reports.</li><li>Identification of unapplied receipts and payment discrepancies.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">AP/AR ageing reports, reconciled supplier and customer accounts, outstanding invoice schedules and payment allocation records.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="profit-and-loss">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-profit-and-loss"><span class="service-detail-number">04</span><span class="service-detail-heading">Income Statement / Profit and Loss Account</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-profit-and-loss">
+            <p class="service-detail-tagline">Know Where Your Revenue Goes and What Your Business Retains.</p>
+            <p class="service-detail-description">We prepare structured Profit and Loss statements by reviewing income, direct costs and operating expenditure. Our work helps accounting firms and businesses maintain reliable periodic reporting and understand movements in financial performance.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Revenue and sales account review.</li><li>Cost of goods sold and direct expense classification.</li><li>Operating and administrative expense allocation.</li><li>Payroll and employee expense review.</li><li>Depreciation and relevant adjustment entries.</li><li>Interest and other non-operating income and expenses.</li><li>Monthly, quarterly and annual Profit and Loss preparation.</li><li>Period-on-period comparisons and variance identification.</li></ul>
+            <h3>Reporting Output</h3>
+            <ul><li>Trading and Profit and Loss statements.</li><li>Revenue and expense breakdowns.</li><li>Gross and net profit calculations.</li><li>Comparative financial statements.</li><li>Supporting general ledger schedules.</li></ul>
+          </div>
+        </article>
+        <article class="service-detail-card" id="cash-flow">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-cash-flow"><span class="service-detail-number">05</span><span class="service-detail-heading">Cash Flow Management</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-cash-flow">
+            <p class="service-detail-tagline">Understand Your Cash Position Before It Becomes a Challenge.</p>
+            <p class="service-detail-description">We support businesses with the preparation and monitoring of cash flow information, helping management understand the movement of funds and plan for upcoming financial commitments.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Cash and bank movement monitoring.</li><li>Classification of operating, investing and financing activities.</li><li>Preparation of direct or indirect cash flow statements.</li><li>Tracking of expected customer receipts and supplier payments.</li><li>Monitoring of short-term cash requirements.</li><li>Cash flow projections using management-provided assumptions.</li><li>Identification of cash flow gaps and unusual movements.</li><li>Periodic cash flow reporting.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">Cash flow statements, cash movement summaries, projected cash flow reports and supporting schedules.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="bank-reconciliation">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-bank-reconciliation"><span class="service-detail-number">06</span><span class="service-detail-heading">Bank Reconciliation</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-bank-reconciliation">
+            <p class="service-detail-tagline">Every Bank Transaction Matched. Every Difference Investigated.</p>
+            <p class="service-detail-description">Our reconciliation team works through bank and financial account statements to ensure that balances in your accounting software correspond with external records. Unmatched items are identified, investigated and documented rather than simply carried forward.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Bank account reconciliation.</li><li>Credit card reconciliation.</li><li>Payment gateway and merchant reconciliation.</li><li>Bank feed matching and transaction allocation.</li><li>Identification of unpresented payments and outstanding deposits.</li><li>Review of bank charges and interest entries.</li><li>Investigation of duplicate and missing transactions.</li><li>Loan account and other balance sheet reconciliations.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">Completed reconciliation statements, outstanding transaction lists, adjustment entries and reconciliation exception reports.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="balance-sheet">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-balance-sheet"><span class="service-detail-number">07</span><span class="service-detail-heading">Balance Sheet</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-balance-sheet">
+            <p class="service-detail-tagline">A Complete View of Assets, Liabilities and Equity.</p>
+            <p class="service-detail-description">We assist with Balance Sheet preparation and account-level reconciliation, ensuring that the figures presented in financial reports are supported by properly maintained ledgers and relevant working papers.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Current and non-current asset classification.</li><li>Fixed asset register maintenance.</li><li>Asset additions, disposals and depreciation entries.</li><li>Loan and borrowing account reconciliation.</li><li>Accounts payable and receivable control account checks.</li><li>Payroll and statutory liability reconciliation.</li><li>GST, VAT and other tax-control account reviews.</li><li>Accruals and prepayments.</li><li>Equity, capital and retained earnings account review.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">Balance Sheet reports, fixed asset schedules, reconciled control accounts and supporting working papers.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="year-end-closing">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-year-end-closing"><span class="service-detail-number">08</span><span class="service-detail-heading">Year-End Closing and Reporting Support</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-year-end-closing">
+            <p class="service-detail-tagline">Be Better Prepared for Every Financial Year-End.</p>
+            <p class="service-detail-description">Year-end is more than preparing a final set of accounts. It involves reviewing balances, identifying outstanding adjustments and ensuring that every significant figure has supporting documentation.</p>
+            <p class="service-detail-description">We provide offshore year-end accounting production support to help accounting practices manage their closing workload.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Trial balance review and ledger scrutiny.</li><li>Bank and credit card reconciliations.</li><li>Balance Sheet account reconciliation.</li><li>Fixed asset and depreciation schedules.</li><li>Accrual and prepayment calculations.</li><li>Outstanding creditor and debtor reviews.</li><li>Loan account reconciliations.</li><li>Year-end journal preparation.</li><li>Supporting schedules and lead schedules.</li><li>Draft financial statement preparation.</li><li>Compilation of year-end working paper files.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">Adjusted trial balances, year-end journals, lead schedules, working paper packs and draft financial statements for the client's review and approval.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="financial-analysis">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-financial-analysis"><span class="service-detail-number">09</span><span class="service-detail-heading">Financial Analysis and Reporting</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-financial-analysis">
+            <p class="service-detail-tagline">Financial Reports That Go Beyond Recording Numbers.</p>
+            <p class="service-detail-description">We turn accounting information into structured reports that help business owners and finance teams understand financial performance. Our reporting support can be tailored to the client's existing management reporting format and business requirements.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Monthly and quarterly management reporting.</li><li>Profit and Loss and Balance Sheet reporting.</li><li>Cash flow reporting.</li><li>Revenue and expense trend analysis.</li><li>Gross and net profit margin analysis.</li><li>Budget versus actual comparisons.</li><li>Expense and departmental performance analysis.</li><li>Identification of unusual financial movements.</li><li>Comparative reporting across accounting periods.</li></ul>
+            <h3>Reporting Output</h3>
+            <ul><li>Monthly management reporting packs.</li><li>Financial performance summaries.</li><li>Budget variance reports.</li><li>Profitability analysis.</li><li>Customised financial schedules and dashboards.</li></ul>
+          </div>
+        </article>
+        <article class="service-detail-card" id="payroll">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-payroll"><span class="service-detail-number">10</span><span class="service-detail-heading">Payroll Processing and Management</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-payroll">
+            <p class="service-detail-tagline">Reliable Payroll Operations, Supported by Accurate Accounting.</p>
+            <p class="service-detail-description">We provide payroll processing and payroll accounting support to businesses and accounting practices, assisting with recurring employee pay cycles, payroll record maintenance and payroll-related reconciliations.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Employee setup and payroll master data.</li><li>Weekly, fortnightly and monthly pay-run processing.</li><li>Ordinary hours, overtime and allowance calculations.</li><li>Leave and termination payment calculations.</li><li>PAYG withholding and applicable deduction processing.</li><li>Superannuation calculations and related records.</li><li>Payslip and payroll summary preparation.</li><li>Payroll journal entries.</li><li>Payroll liability reconciliations.</li><li>Payroll reporting and year-end schedules.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">Processed pay runs, payslips, payroll summaries, journal entries and reconciled payroll records.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="management-accounting">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-management-accounting"><span class="service-detail-number">11</span><span class="service-detail-heading">Management Accounting</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-management-accounting">
+            <p class="service-detail-tagline">Giving Management Better Control Over Costs and Performance.</p>
+            <p class="service-detail-description">We provide management accounting production support through budgeting, cost analysis, financial monitoring and preparation of management information reports.</p>
+            <h3>What We Handle</h3>
+            <ul><li>Preparation of periodic management accounts.</li><li>Budget preparation and consolidation.</li><li>Actual versus budget performance tracking.</li><li>Cost centre and departmental expense analysis.</li><li>Revenue and gross margin monitoring.</li><li>Variance analysis.</li><li>Profitability analysis by business segment, where data is available.</li><li>Financial forecasting based on management assumptions.</li><li>Preparation of MIS reports and management dashboards.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">Management accounts, budget reports, cost analysis, variance schedules and financial performance dashboards.</p>
+          </div>
+        </article>
+        <article class="service-detail-card" id="cloud-software-setup">
+          <h2><button class="service-detail-trigger" type="button" aria-expanded="false" aria-controls="details-cloud-software-setup"><span class="service-detail-number">12</span><span class="service-detail-heading">Cloud-Based Software Setup</span><span class="service-detail-toggle" aria-hidden="true">+</span></button></h2>
+          <div class="service-detail-content" id="details-cloud-software-setup">
+            <p class="service-detail-tagline">The Right Accounting Structure Starts with the Right Setup.</p>
+            <p class="service-detail-description">We help businesses and accounting practices establish and organise their cloud-based accounting environments. From initial configuration to data migration, our support focuses on creating a structured system that is ready for ongoing accounting operations.</p>
+            <h3>What We Handle</h3>
+            <ul><li>QuickBooks Online and Xero setup.</li><li>Business profile and financial year configuration.</li><li>Chart of accounts creation and customisation.</li><li>Customer and supplier master-data setup.</li><li>Bank account and feed configuration support.</li><li>Opening balance entry and verification.</li><li>Tax-code and tracking-category configuration.</li><li>Historical accounting data migration.</li><li>Payroll module setup, where applicable.</li><li>Invoice templates and recurring transaction configuration.</li><li>Initial system review and transaction testing.</li></ul>
+            <h3>What You Receive</h3><p class="service-detail-description">Configured accounting software, organised chart of accounts, verified opening balances and structured customer and supplier records.</p>
+          </div>
+        </article>
+      </div>
+      <div class="service-card-backdrop" hidden aria-hidden="true"></div>
+
+      <section class="software-detail-section" aria-labelledby="software-heading">
+        <div class="section-tag gap-2 mb-2"><div class="tag-dot"></div><span class="label">Our tools</span></div>
+        <h2 id="software-heading" class="display-md">Software We Work With</h2>
+        <div class="software-detail-grid">
+          <article><img class="software-detail-logo" src="assets/xero.png" alt="Xero logo"><h3>Xero</h3><p>Cloud accounting for invoicing, bank feeds and reporting.</p></article>
+          <article><img class="software-detail-logo" src="assets/quickbooks.png" alt="QuickBooks logo"><h3>QuickBooks</h3><p>Bookkeeping, invoicing and expense tracking.</p></article>
+          <article><img class="software-detail-logo" src="assets/microsoft-excel.png" alt="Microsoft Excel logo"><h3>Microsoft Excel</h3><p>Custom reports, budgets, reconciliations and analysis.</p></article>
+          <article><img class="software-detail-logo" src="assets/microsoft-dynamics-365.png" alt="Microsoft Dynamics 365 logo"><h3>Microsoft Dynamics 365</h3><p>Finance and business management for growing and larger organisations.</p></article>
+        </div>
+      </section>
+      <div class="services-contact-cta">
+        <div class="services-contact-copy">
+          <h2>Need help with your accounts?</h2>
+          <p>Talk to our team about the right support for your business.</p>
+          <div class="services-contact-people">
+            <div class="services-contact-person">
+              <strong>Arvinder Kaur</strong>
+              <span>Director</span>
+              <a href="mailto:in.mgassociates@gmail.com">in.mgassociates@gmail.com</a>
+            </div>
+            <div class="services-contact-person">
+              <strong>Gagan Kalia</strong>
+              <span>Financial Consultant</span>
+              <span>CA | FCA | IP | FAFD | DISA</span>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-primary" onclick="showPage('contact')">Book a Free Consultation Call</button>
+      </div>
+    </div>
+  </section>
+</main>
+  <footer class="footer"><div class="footer-bottom"><div class="container footer-bottom-inner"><span>© 2025 MG Associates. All rights reserved.</span><div class="footer-legal"><a onclick="showPage('privacy')">Privacy</a><a onclick="showPage('terms')">Terms</a></div></div></div></footer>
+
+<button class="chatbot-btn" onclick="toggleChatbot()" title="AI Assistant" aria-label="Open AI Assistant">
+  🌐
+  <div class="chatbot-badge">AI</div>
+</button>
+
+<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-avatar">🤖</div>
+    <div class="chatbot-header-info">
+      <div class="chatbot-name">MGA Assistant</div>
+      <div class="chatbot-status">Online · Typically replies instantly</div>
+    </div>
+    <div class="chatbot-close" onclick="toggleChatbot()">✕</div>
+  </div>
+  <div class="chatbot-messages" id="chatMessages">
+    <div class="chat-msg bot">
+      <div class="chat-bubble">Hello! 👋 I'm the MG Associates AI assistant. I can help with services, tax queries, and onboarding. What brings you here today?</div>
+      <div class="chat-time">Just now</div>
+      <div class="chat-options">
+        <button class="chat-option" onclick="chatReply('Services & Support')">💼 Services & Support</button>
+        <button class="chat-option" onclick="chatReply('Free Consultation Call')">📞 Free Consultation Call</button>
+        <button class="chat-option" onclick="chatReply('Talk to a Human')">👤 Talk to a Human</button>
+      </div>
+    </div>
+  </div>
+  <div class="chatbot-footer">
+    <input class="chatbot-input" id="chatInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendChat()">
+    <button class="chatbot-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   COOKIE BANNER                                  -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+<div class="cookie-banner" id="cookieBanner">
+  <div>🍪 We use cookies to enhance your experience. By continuing, you agree to our <a onclick="showPage('privacy')">Privacy Policy</a> and <a onclick="showPage('terms')">Terms</a>.</div>
+  <div class="cookie-actions">
+    <button class="btn btn-outline-white btn-sm" onclick="dismissCookie()">Decline</button>
+    <button class="btn btn-primary btn-sm" onclick="dismissCookie()">Accept All</button>
+  </div>
+</div>
+
+<!-- Notification Toast -->
+<div class="notification" id="notif">
+  <div class="notification-title" id="notif-title"></div>
+  <div class="notification-msg" id="notif-msg"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗ -->
+<!--   JAVASCRIPT                                     -->
+<!-- ╚══════════════════════════════════════════════╝ -->
+
+<script src="script.js"></script>
+</body>
+</html>
