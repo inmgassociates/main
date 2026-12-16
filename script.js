@@ -124,17 +124,16 @@ async function submitContactForm(event) {
   event.preventDefault();
   const form = event.currentTarget;
   const fields = new FormData(form);
-  const firstName = String(fields.get('firstName') || '').trim();
-  const lastName = String(fields.get('lastName') || '').trim();
   const countryCode = String(fields.get('countryCode') || '').trim();
   const phoneNumber = String(fields.get('phone') || '').trim();
   const payload = {
-    name: [firstName, lastName].filter(Boolean).join(' ') || String(fields.get('name') || '').trim(),
+    name: String(fields.get('name') || '').trim(),
     email: String(fields.get('email') || '').trim(),
     phone: [countryCode, phoneNumber].filter(Boolean).join(' '),
     service: String(fields.get('service') || '').trim(),
     message: String(fields.get('message') || '').trim(),
-    privacyConsent: fields.get('privacyConsent') === 'on'
+    privacyConsent: fields.get('privacyConsent') === 'on',
+    source: form.id === 'homeContactForm' ? 'home' : 'contact'
   };
   const submitButton = form.querySelector('button[type="submit"]');
   const originalButtonText = submitButton.textContent;
@@ -196,8 +195,6 @@ function toggleFaq(el) {
 
 /* ── CHATBOT ── */
 let chatOpen = false;
-let chatRequestInProgress = false;
-let previousInteractionId = null;
 
 function toggleChatbot() {
   chatOpen = !chatOpen;
@@ -206,66 +203,49 @@ function toggleChatbot() {
 }
 
 function chatReply(message) {
-  if (chatRequestInProgress) return;
   addMessage(message, 'user');
   sendMessageToAssistant(message);
 }
 
-async function sendChat() {
+function sendChat() {
   const input = document.getElementById('chatInput');
-  if (!input || chatRequestInProgress) return;
+  if (!input) return;
   const text = input.value.trim();
   if (!text) return;
   addMessage(text, 'user');
   input.value = '';
-  await sendMessageToAssistant(text);
+  sendMessageToAssistant(text);
 }
 
-async function sendMessageToAssistant(text) {
-  if (chatRequestInProgress) return;
+function getAssistantReply(message) {
+  const text = message.toLowerCase();
+  const contactDetails = 'Call +91 9569234976 or email in.mgassociates@gmail.com.';
 
-  const input = document.getElementById('chatInput');
-  const sendButton = document.querySelector('#chatbotWindow .chatbot-send');
-  const options = document.querySelectorAll('#chatbotWindow .chat-option');
-  const pendingMessage = addMessage('Thinking...', 'bot');
-  pendingMessage.classList.add('is-pending');
-  chatRequestInProgress = true;
-  if (input) input.disabled = true;
-  if (sendButton) sendButton.disabled = true;
-  options.forEach(option => { option.disabled = true; });
-
-  try {
-    const response = await fetch('/api/chat', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ message: text, previousInteractionId })
-    });
-    let result;
-    try {
-      result = await response.json();
-    } catch {
-      throw new Error('The assistant returned an invalid response. Please try again.');
-    }
-    if (!response.ok) {
-      throw new Error(result.error || 'The assistant could not respond. Please try again.');
-    }
-    if (typeof result.reply !== 'string' || !result.reply.trim()) {
-      throw new Error('The assistant returned an empty response. Please try again.');
-    }
-    previousInteractionId = result.interactionId || null;
-    pendingMessage.querySelector('.chat-bubble').textContent = result.reply;
-    pendingMessage.classList.remove('is-pending');
-  } catch (error) {
-    pendingMessage.querySelector('.chat-bubble').textContent =
-      error.message || 'The assistant could not respond. Please try again.';
-    pendingMessage.classList.remove('is-pending');
-  } finally {
-    chatRequestInProgress = false;
-    if (input) input.disabled = false;
-    if (sendButton) sendButton.disabled = false;
-    options.forEach(option => { option.disabled = false; });
-    if (input) input.focus();
+  if (/\b(human|person|agent|representative|someone)\b/.test(text)) {
+    return `You can speak with the MG Associates team directly. ${contactDetails}`;
   }
+  if (/\b(tax|taxation|legal|financial|return|accounts?)\b.{0,40}\b(advice|should|pay|owe|calculate|calculation|amount)\b|\b(should|pay|owe|calculate|calculation|amount)\b.{0,40}\b(tax|taxation|legal|financial|return|accounts?)\b/.test(text)) {
+    return `I can share general information, but not personal tax, legal, or financial advice. Please contact the team for help with your situation. ${contactDetails}`;
+  }
+  if (/\b(consult|consultation|appointment|schedule|book|call)\b/.test(text)) {
+    return `To ask about a consultation, contact MG Associates by phone or email. ${contactDetails}`;
+  }
+  if (/\b(services?|tax|taxation|bookkeep|telebook|account\w*|financial|business|setup)\b/.test(text)) {
+    return 'MG Associates offers taxation, bookkeeping, accountancy, financial management, and business setup services. Tell me which service you would like to know about, or contact the team for details.';
+  }
+  if (/\b(contact|phone|email|reach|speak|talk)\b/.test(text)) {
+    return `You can contact MG Associates by phone or email. ${contactDetails}`;
+  }
+  if (/^(hi|hello|hey)\b/.test(text)) {
+    return 'Hello! I can help with information about MG Associates services or consultations. What would you like to know?';
+  }
+  return `I can help with MG Associates services, consultations, or contacting the team. For specific questions, contact the team: ${contactDetails}`;
+}
+
+function sendMessageToAssistant(text) {
+  addMessage(getAssistantReply(text), 'bot');
+  const input = document.getElementById('chatInput');
+  if (input) input.focus();
 }
 
 function addMessage(text, type) {

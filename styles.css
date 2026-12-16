@@ -475,10 +475,15 @@ textarea.form-input { resize: vertical; min-height: 130px; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .logo { display: flex; align-items: center; gap: 0.75rem; }
 .logo-mark {
-  width: 38px; height: 38px; background: var(--brick);
+  width: 38px; height: 38px; background: var(--white);
+  border: 1px solid rgba(23,54,111,0.12);
   border-radius: 4px; display: flex; align-items: center; justify-content: center;
-  font-family: var(--ff-display); font-weight: 700; font-size: 1rem; color: #fff;
-  letter-spacing: -0.02em;
+}
+.logo-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 .logo-text { font-family: var(--ff-display); font-size: 1.2rem; font-weight: 600; color: var(--graphite); letter-spacing: 0.02em; }
 .logo-text span { color: var(--lavender); font-weight: 400; font-size: 0.85rem; display: block; letter-spacing: 0.04em; margin-top: -4px; }
@@ -505,6 +510,7 @@ textarea.form-input { resize: vertical; min-height: 130px; }
 .page-top { padding-top: 72px; }
 
 .contact-hero {
+  margin-top: 72px;
   min-height: calc(100vh - 72px);
   background: var(--graphite);
   color: var(--white);
@@ -1256,6 +1262,20 @@ body.service-dialog-open { overflow: hidden; }
 .chatbot-send:hover { background: var(--brick-dark); }
 .chatbot-send:disabled { cursor: wait; opacity: 0.6; }
 .chatbot-input:disabled { opacity: 0.7; }
+
+@media (max-width: 600px), (max-height: 700px) {
+  .chatbot-window {
+    right: 1rem;
+    bottom: 5.5rem;
+    width: min(360px, calc(100vw - 3rem));
+    height: min(520px, calc(100dvh - 8rem));
+  }
+
+  .chatbot-btn {
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
 
 /* ═══════════════════════════════════════════════
    COOKIE BANNER

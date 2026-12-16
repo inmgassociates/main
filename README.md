@@ -1,14 +1,13 @@
 # MG Associates website
 
-## Run the Gemini-powered chat assistant
+## Chat assistant
 
-1. Install Node.js 20.6 or newer.
-2. Copy `.env.example` to `.env`.
-3. Open `.env` and replace `YOUR_GOOGLE_AI_STUDIO_API_KEY_HERE` with your Google AI Studio API key. Keep `.env` private; it is excluded from Git.
-4. Run `npm start` and open <http://localhost:3000>.
+The chat uses built-in conditional replies for services, consultations, human support, and general questions. It does not use Gemini or require an API key.
 
-The website and `/api/chat` endpoint must be served by this Node server. Do not open an HTML file directly or publish the API key in browser code. Set `GEMINI_MODEL` in `.env` if you want to use another model available to your API key.
+Run `npm start` and open <http://localhost:3000> to use the website.
 
 ## Connect the contact forms
 
-The homepage and contact-page forms both submit to `/api/contact`. Set `CONTACT_FORM_ENDPOINT` in `.env` to an HTTPS endpoint that accepts a JSON POST with `name`, `email`, `phone`, `service`, `message`, and `privacyConsent` fields. Set `CONTACT_FORM_BEARER_TOKEN` if the endpoint requires a bearer token. Contact submissions return a clear configuration error until an endpoint is set.
+Both forms submit to the server-side `/api/contact` route, which inserts records into Supabase's `contact_submissions` table. Create the table by running [supabase-schema.sql](./supabase-schema.sql) in the Supabase SQL Editor.
+
+Set `SUPABASE_URL` to your project URL and `SUPABASE_SERVICE_ROLE_KEY` to your service-role key in the private `.env` file. Never put the service-role key in browser code or commit it. The form source is stored as `home` or `contact`; the table also stores the submitted details, privacy consent, and creation time.
