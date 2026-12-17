@@ -104,9 +104,10 @@ async function handleContact(request, response) {
 
   const address = request.socket.remoteAddress || 'unknown';
   if (!allowRequest(address, contactRequestsByAddress)) {
-    response.setHeader('Retry-After', '60');
-    return sendJson(response, 429, { error: 'Too many contact requests. Please wait a minute and try again.' });
-  }
+    response.setHeader('Retry-After', String(Math.ceil(rateLimitWindowMs / 1000)));
+return sendJson(response, 429, {
+  error: 'Too many contact requests. Please wait 10 minutes and try again.'
+});  }
 
   let payload;
   try {
@@ -124,25 +125,35 @@ async function handleContact(request, response) {
     return sendJson(response, 400, { error: 'Contact request must be a JSON object.' });
   }
 
-  if (payload.source !== 'home' && payload.source !== 'contact') {
-    return sendJson(response, 400, { error: 'Contact request has an invalid form source.' });
-  }
 
-  const fields = ['name', 'email', 'phone', 'service', 'message'];
+  const fields = [
+  'name',
+  'email',
+  'country_code',
+  'contact_number',
+  'service',
+  'message'
+];
   if (fields.some(field => typeof payload[field] !== 'string' || !payload[field].trim())) {
     return sendJson(response, 400, { error: 'Complete all required contact form fields.' });
   }
   const contact = {
-    name: payload.name.trim(),
-    email: payload.email.trim(),
-    phone: payload.phone.trim(),
-    service: payload.service.trim(),
-    message: payload.message.trim(),
-    privacyConsent: payload.privacyConsent === true,
-    source: payload.source
-  };
-  if (contact.name.length > 200 || contact.email.length > 254 || contact.phone.length > 80 ||
-      contact.service.length > 200 || contact.message.length > maxMessageLength) {
+  name: payload.name.trim(),
+  email: payload.email.trim(),
+  country_code: payload.country_code.trim(),
+  contact_number: payload.contact_number.trim(),
+  service: payload.service.trim(),
+  message: payload.message.trim(),
+  privacyConsent: payload.privacyConsent === true
+};
+  if (
+  contact.name.length > 200 ||
+  contact.email.length > 254 ||
+  contact.country_code.length > 10 ||
+  contact.contact_number.length > 80 ||
+  contact.service.length > 200 ||
+  contact.message.length > maxMessageLength
+) {
     return sendJson(response, 400, { error: 'One or more contact fields exceed the allowed length.' });
   }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email)) {
@@ -159,18 +170,17 @@ async function handleContact(request, response) {
       headers: {
         'Content-Type': 'application/json',
         apikey: process.env.SUPABASE_SERVICE_ROLE_KEY,
-        Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}`,
-        Prefer: 'return=minimal'
-      },
+        Prefer: 'return=representation'
+},
       body: JSON.stringify({
         name: contact.name,
         email: contact.email,
-        phone: contact.phone,
+        country_code: contact.country_code,
+        contact_number: contact.contact_number,
         service: contact.service,
         message: contact.message,
-        privacy_consent: contact.privacyConsent,
-        source: contact.source
-      }),
+        privacy_consent: contact.privacyConsent
+}),
       signal: AbortSignal.timeout(15000)
     });
   } catch (error) {
@@ -179,8 +189,24 @@ async function handleContact(request, response) {
   }
 
   if (!upstream.ok) {
-    console.error(`Supabase returned HTTP ${upstream.status} for a contact submission.`);
+    let upstreamDetails = '';
+    try {
+      upstreamDetails = await upstream.text();
+    } catch {}
+    console.error(`Supabase returned HTTP ${upstream.status} for a contact submission: ${upstreamDetails}`);
     return sendJson(response, 502, { error: 'Could not deliver your message. Please try again.' });
+  }
+
+  let insertedRows;
+  try {
+    insertedRows = await upstream.json();
+  } catch {
+    console.error('Supabase returned an invalid insert response.');
+    return sendJson(response, 502, { error: 'Could not confirm your message was delivered. Please try again.' });
+  }
+  if (!Array.isArray(insertedRows) || insertedRows.length !== 1) {
+    console.error('Supabase did not confirm exactly one inserted contact submission.');
+    return sendJson(response, 502, { error: 'Could not confirm your message was delivered. Please try again.' });
   }
 
   return sendJson(response, 200, { ok: true });

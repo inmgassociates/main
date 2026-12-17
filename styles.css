@@ -1048,8 +1048,11 @@ body.service-dialog-open { overflow: hidden; }
 .services-contact-person strong { font-size: 0.95rem; }
 .services-contact-person span,
 .services-contact-person a { color: rgba(255,255,255,0.72); }
+.section .services-contact-person span,
+.section .services-contact-person a { color: var(--charcoal); }
 .services-contact-person a { width: fit-content; text-decoration: underline; text-underline-offset: 2px; }
 .services-contact-person a:hover { color: #fff; }
+.section .services-contact-person a:hover { color: var(--brick); }
 @media (max-width: 900px) {
   .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .software-detail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1232,9 +1235,6 @@ body.service-dialog-open { overflow: hidden; }
 .footer-main { padding: 4rem 0 2.5rem; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; }
 .footer-brand p { font-size: 0.87rem; line-height: 1.7; margin: 1rem 0 1.5rem; color: rgba(255,255,255,0.4); }
-.footer-social { display: flex; gap: 0.6rem; }
-.social-btn { width: 36px; height: 36px; background: rgba(255,255,255,0.06); border-radius: 6px; display: flex; align-items: center; justify-content: center; transition: all var(--transition); font-size: 0.85rem; }
-.social-btn:hover { background: var(--brick); color: #fff; }
 .footer-col h4 { font-family: var(--ff-display); font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.85); margin-bottom: 1rem; }
 .footer-col li { margin-bottom: 0.5rem; }
 .footer-col a { font-size: 0.85rem; color: rgba(255,255,255,0.45); transition: color var(--transition); }
@@ -1244,10 +1244,6 @@ body.service-dialog-open { overflow: hidden; }
 .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .footer-legal a { color: rgba(255,255,255,0.35); transition: color var(--transition); }
 .footer-legal a:hover { color: var(--brick); }
-.newsletter-form { display: flex; gap: 0.5rem; }
-.newsletter-input { flex: 1; padding: 0.7rem 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); color: var(--white); font-size: 0.85rem; outline: none; }
-.newsletter-input::placeholder { color: rgba(255,255,255,0.3); }
-.newsletter-input:focus { border-color: var(--brick); }
 @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; } }
 @media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr; } }
 
@@ -1330,18 +1326,6 @@ body.service-dialog-open { overflow: hidden; }
 .cookie-banner.show { transform: translateY(0); }
 .cookie-banner a { color: var(--brick); }
 .cookie-actions { display: flex; gap: 0.75rem; }
-
-/* ═══════════════════════════════════════════════
-   WHATSAPP
-═══════════════════════════════════════════════ */
-.whatsapp-btn {
-  position: fixed; top: 5.75rem; right: 1.8rem; z-index: 9997;
-  width: 52px; height: 52px; border-radius: 50%; background: #25D366;
-  box-shadow: 0 4px 18px rgba(37,211,102,0.35); display: flex; align-items: center; justify-content: center;
-  font-size: 1.4rem; cursor: pointer; transition: all var(--transition);
-  border: none; color: white; text-decoration: none;
-}
-.whatsapp-btn:hover { transform: scale(1.1); }
 
 /* ═══════════════════════════════════════════════
    MISC COMPONENTS

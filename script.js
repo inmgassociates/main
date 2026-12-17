@@ -129,12 +129,12 @@ async function submitContactForm(event) {
   const payload = {
     name: String(fields.get('name') || '').trim(),
     email: String(fields.get('email') || '').trim(),
-    phone: [countryCode, phoneNumber].filter(Boolean).join(' '),
+    country_code: countryCode,
+    contact_number: phoneNumber,
     service: String(fields.get('service') || '').trim(),
     message: String(fields.get('message') || '').trim(),
-    privacyConsent: fields.get('privacyConsent') === 'on',
-    source: form.id === 'homeContactForm' ? 'home' : 'contact'
-  };
+    privacyConsent: fields.get('privacyConsent') === 'on'
+};
   const submitButton = form.querySelector('button[type="submit"]');
   const originalButtonText = submitButton.textContent;
   submitButton.disabled = true;
@@ -219,7 +219,7 @@ function sendChat() {
 
 function getAssistantReply(message) {
   const text = message.toLowerCase();
-  const contactDetails = 'Call +91 9569234976 or email in.mgassociates@gmail.com.';
+  const contactDetails = 'Email in.mgassociates@gmail.com.';
 
   if (/\b(human|person|agent|representative|someone)\b/.test(text)) {
     return `You can speak with the MG Associates team directly. ${contactDetails}`;

@@ -46,8 +46,7 @@
       <div class="grid-2">
         <div>
           <h2 class="display-md mb-3">Get in Touch</h2>
-          <div class="contact-info-item"><div class="contact-info-icon">📍</div><div><div class="contact-info-label">Office Address</div><div class="contact-info-value">203, Smart Square, C704 Magnet House, Palam Extension, Ram Phal Chowk, near Shiksha Bharti School, Sector 7 Dwarka, New Delhi, Delhi 110077, India</div></div></div>
-          <div class="contact-info-item"><div class="contact-info-icon">📞</div><div><div class="contact-info-label">Phone</div><div class="contact-info-value">+91 9569234976</div></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon">📍</div><div><div class="contact-info-label">Office Address</div><div class="contact-info-value">Smart Square, C704 Magnet House, Sector 7 Dwarka, New Delhi, Delhi 110077, India</div></div></div>
           <div class="contact-info-item"><div class="contact-info-icon">✉️</div><div><div class="contact-info-label">Email</div><div class="contact-info-value">in.mgassociates@gmail.com</div></div></div>
           <div class="contact-info-item"><div class="contact-info-icon">🕐</div><div><div class="contact-info-label">Working Hours</div><div class="contact-info-value">Mon–Sat: 9:00 AM – 5:00 PM IST · International: Email 24/7</div></div></div>
           <div class="map-embed">
@@ -61,8 +60,48 @@
           <form id="contactForm" onsubmit="submitContactForm(event)">
             <div class="form-group"><label class="form-label" for="contactName">Full Name</label><input class="form-input" id="contactName" name="name" placeholder="Your full name" autocomplete="name" required></div>
             <div class="form-group"><label class="form-label" for="contactEmail">Email Address</label><input class="form-input" id="contactEmail" name="email" type="email" placeholder="rajesh@company.com" autocomplete="email" required></div>
-            <div class="form-group"><label class="form-label" for="contactPhone">Phone Number</label><input class="form-input" id="contactPhone" name="phone" type="tel" placeholder="+91 9569234976" autocomplete="tel" required></div>
-            <div class="form-group"><label class="form-label" for="contactService">Service Interested In</label><select class="form-input" id="contactService" name="service" required><option value="" selected disabled>Select a service...</option><option>Taxation</option><option>Bookkeeping / Telebooking</option><option>Accountancy</option><option>Financial Management</option><option>Business Setup</option><option>General Inquiry</option></select></div>
+            <div class="form-group">
+  <label class="form-label" for="contactCountryCode">Phone Number</label>
+  <div style="display:flex; gap:10px;">
+    <select class="form-input" id="contactCountryCode" name="countryCode"
+            required style="max-width:130px;">
+      <option value="+61">🇦🇺 +61</option>
+      <option value="+91" selected>🇮🇳 +91</option>
+      <option value="+1">🇺🇸 +1</option>
+      <option value="+44">🇬🇧 +44</option>
+      <option value="+971">🇦🇪 +971</option>
+      <option value="+64">🇳🇿 +64</option>
+      <option value="+65">🇸🇬 +65</option>
+    </select>
+    <input class="form-input" id="contactPhone" name="phone"
+           type="tel" placeholder="Enter your phone number"
+           autocomplete="tel-national" required>
+  </div>
+</div>
+            <div class="form-group">
+              <label class="form-label" for="contactService">Service Interested In</label>
+              <select class="form-input" id="contactService" name="service" required>
+                <option value="" selected disabled>Select a service...</option>
+                <option>Bookkeeping</option>
+                <option>Detailed Transaction Recording</option>
+                <option>Accounts Payable and Receivables</option>
+                <option>Income Statement / Profit and Loss Account</option>
+                <option>Cash Flow Management</option>
+                <option>Bank Reconciliation</option>
+                <option>Balance Sheet</option>
+                <option>Year-End Closing and Reporting Support</option>
+                <option>Financial Analysis and Reporting</option>
+                <option>Payroll Processing and Management</option>
+                <option>Management Accounting</option>
+                <option>Cloud-Based Software Setup</option>
+                <option>Taxation</option>
+                <option>Telebooking</option>
+                <option>Accountancy</option>
+                <option>Financial Management</option>
+                <option>Business Setup</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
             <div class="form-group"><label class="form-label" for="contactMessage">Message</label><textarea class="form-input" id="contactMessage" name="message" placeholder="Tell us about your requirements..." required></textarea></div>
             <div class="terms-check mb-3"><input id="contactPrivacyConsent" name="privacyConsent" type="checkbox" required><span><label for="contactPrivacyConsent">I agree to the <a onclick="showPage('privacy')">Privacy Policy</a> and consent to being contacted by MG Associates.</label></span></div>
             <button class="btn btn-primary" type="submit" style="width:100%;">Send Message →</button>
@@ -77,8 +116,6 @@
   🌐
   <div class="chatbot-badge">AI</div>
 </button>
-
-<a class="whatsapp-btn" href="https://wa.me/919569234976" target="_blank" title="WhatsApp Us">💬</a>
 
 <div class="chatbot-window" id="chatbotWindow">
   <div class="chatbot-header">

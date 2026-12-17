@@ -10,4 +10,31 @@ create table if not exists public.contact_submissions (
   created_at timestamptz not null default now()
 );
 
+alter table public.contact_submissions
+  add column if not exists phone text;
+
+update public.contact_submissions
+set phone = ''
+where phone is null;
+
+alter table public.contact_submissions
+  alter column phone set not null;
+
+do $$
+begin
+  if not exists (
+    select 1
+    from pg_constraint
+    where conname = 'contact_submissions_phone_length'
+      and conrelid = 'public.contact_submissions'::regclass
+  ) then
+    alter table public.contact_submissions
+      add constraint contact_submissions_phone_length
+      check (char_length(phone) <= 80);
+  end if;
+end
+$$;
+
 alter table public.contact_submissions enable row level security;
+
+grant insert on table public.contact_submissions to service_role;
