@@ -1248,6 +1248,7 @@ body.service-dialog-open { overflow: hidden; }
    PAGE HERO BANNER
 ═══════════════════════════════════════════════ */
 .page-hero { background: var(--graphite); padding: clamp(4rem, 8vw, 6rem) 0 clamp(2.5rem, 5vw, 4rem); position: relative; overflow: hidden; }
+.page-hero.page-top { padding-top: calc(clamp(4rem, 8vw, 6rem) + 2rem); }
 .page-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(36,87,214,0.12) 0%, transparent 70%); }
 .page-hero-inner { position: relative; z-index: 2; }
 .page-hero h1 { color: var(--white); margin-bottom: 0.75rem; }
